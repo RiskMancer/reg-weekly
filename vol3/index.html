@@ -253,6 +253,28 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
 .foot .issue-nav{flex-basis:100%;margin-bottom:6px}
 .foot .issue-nav a{color:var(--jade-ui);border:1px solid var(--line);font-size:.85rem}
 .foot .issue-nav a:hover,.foot .issue-nav a:focus-visible{background:var(--jade-soft)}
+/* 2026-12-12 起：正式法規要一眼看出來（富民 Vol.3 回饋） */
+a.stat.law{background:var(--jade-soft);box-shadow:inset 0 3px 0 var(--jade-ui)}
+a.stat.law .k{color:var(--jade-ui);font-weight:700}
+a.stat.law .v{color:var(--jade-ui)}
+.law-hl{border:2px solid var(--jade-ui);border-left-width:6px;background:var(--jade-soft);padding:14px 18px;display:grid;gap:10px}
+.law-hl-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.law-hl-h strong{font-size:1.05rem;font-weight:900}
+.law-hl ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.law-hl li{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:4px 12px;align-items:baseline;font-size:.92rem}
+.law-hl li .dt{font-family:var(--f-num);color:var(--muted);font-size:.82rem;white-space:nowrap}
+.law-hl li .who{font-size:.82rem;color:var(--jade-ui);font-weight:700;white-space:nowrap}
+.law-hl li a{color:var(--ink);font-weight:700;text-decoration:none}
+.law-hl li a:hover{color:var(--jade-ui);text-decoration:underline}
+.law-hl.is-empty{border-style:dashed;border-left-width:6px;background:transparent}
+.law-hl.is-empty p{margin:0;font-size:.9rem;color:var(--muted)}
+@media (max-width:720px){.law-hl li{grid-template-columns:auto minmax(0,1fr)}.law-hl li a{grid-column:1/-1}}
+
+.list tr[data-t="law"] td{background:var(--jade-soft)}
+.list tr[data-t="law"] td:first-child{box-shadow:inset 4px 0 0 var(--jade-ui)}
+.list tr[data-t="law"] td.sum a{font-weight:800}
+.card[data-t="law"]{border:2px solid var(--jade-ui);border-left:6px solid var(--jade-ui)}
+.card[data-t="law"] .card-h{background:var(--jade-soft)}
 </style>
 
 <header class="mast gut">
@@ -302,11 +324,18 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
 
   <div class="stats">
     <a class="stat" href="#list" data-go="all"><span class="k">本週新增</span><span class="v">9<small>則</small></span><span class="d">上週：5</span><span class="go">看更新清單 ↓</span></a>
-    <a class="stat" href="#list" data-go="law"><span class="k">正式法規</span><span class="v">1<small>則</small></span><span class="d">上週：0</span><span class="go">只看正式法規 ↓</span></a>
+    <a class="stat law" href="#laws" data-go="all"><span class="k">正式法規</span><span class="v">1<small>則</small></span><span class="d">上週：0</span><span class="go">看本期正式法規 ↓</span></a>
     <a class="stat" href="#deadlines" data-go="all"><span class="k">意見徵詢中</span><span class="v">0<small>則</small></span><span class="d">上週：3</span><span class="go">看未來重要日期 ↓</span></a>
     <a class="stat" href="#tracker" data-go="all"><span class="k">有動態的追蹤項目</span><span class="v">3<small>/ 15</small></span><span class="d">上週：2</span><span class="go">看 15 項總覽 ↓</span></a>
   </div>
   <p class="note">本期只收錄讀過官方原文、內容可確定的資訊；只有媒體或次級來源的消息不列入。本期沒有新開放的意見徵詢；仍在徵詢中的 AMLA 草案（<a href="https://www.amla.europa.eu/policy/public-consultations_en">12/23、2027/2/25、2027/2/26 截止</a>）與虛擬資產服務法 8 項子法草案（<a href="https://www.fsc.gov.tw/ch/home.jsp?id=133&amp;parentpath=0,3&amp;mcustomize=lawnotice_view.jsp&amp;dataserno=202611060002&amp;dtable=NoticeLaw">12/16 截止</a>）列在「四、未來重要日期」。<a href="#u1">U1</a>、<a href="#u2">U2</a> 是 AMLA 完成徵詢後送交執委會的最終草案，執委會尚未通過，所以標為草案。</p>
+
+    <div class="law-hl" id="laws" style="scroll-margin-top:16px">
+    <div class="law-hl-h"><span class="t t-law">正式法規</span><strong>本期正式法規 1 則</strong></div>
+    <ul>
+      <li><span class="dt">12-03</span><span class="who">數位發展部｜ISMS（資安法）</span><a href="#u8">修正「數位發展部所管特定非公務機關資通安全管理作業辦法」，自發布日施行</a></li>
+    </ul>
+  </div>
 
   <div class="dist">
     <span class="sub">文件類型</span>

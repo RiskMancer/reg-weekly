@@ -252,6 +252,28 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
 .foot .issue-nav{flex-basis:100%;margin-bottom:6px}
 .foot .issue-nav a{color:var(--jade-ui);border:1px solid var(--line);font-size:.85rem}
 .foot .issue-nav a:hover,.foot .issue-nav a:focus-visible{background:var(--jade-soft)}
+/* 2026-12-12 起：正式法規要一眼看出來（富民 Vol.3 回饋） */
+a.stat.law{background:var(--jade-soft);box-shadow:inset 0 3px 0 var(--jade-ui)}
+a.stat.law .k{color:var(--jade-ui);font-weight:700}
+a.stat.law .v{color:var(--jade-ui)}
+.law-hl{border:2px solid var(--jade-ui);border-left-width:6px;background:var(--jade-soft);padding:14px 18px;display:grid;gap:10px}
+.law-hl-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.law-hl-h strong{font-size:1.05rem;font-weight:900}
+.law-hl ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.law-hl li{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:4px 12px;align-items:baseline;font-size:.92rem}
+.law-hl li .dt{font-family:var(--f-num);color:var(--muted);font-size:.82rem;white-space:nowrap}
+.law-hl li .who{font-size:.82rem;color:var(--jade-ui);font-weight:700;white-space:nowrap}
+.law-hl li a{color:var(--ink);font-weight:700;text-decoration:none}
+.law-hl li a:hover{color:var(--jade-ui);text-decoration:underline}
+.law-hl.is-empty{border-style:dashed;border-left-width:6px;background:transparent}
+.law-hl.is-empty p{margin:0;font-size:.9rem;color:var(--muted)}
+@media (max-width:720px){.law-hl li{grid-template-columns:auto minmax(0,1fr)}.law-hl li a{grid-column:1/-1}}
+
+.list tr[data-t="law"] td{background:var(--jade-soft)}
+.list tr[data-t="law"] td:first-child{box-shadow:inset 4px 0 0 var(--jade-ui)}
+.list tr[data-t="law"] td.sum a{font-weight:800}
+.card[data-t="law"]{border:2px solid var(--jade-ui);border-left:6px solid var(--jade-ui)}
+.card[data-t="law"] .card-h{background:var(--jade-soft)}
 </style>
 
 <header class="mast gut">
@@ -301,11 +323,16 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
 
   <div class="stats">
     <a class="stat" href="#list" data-go="all"><span class="k">本週新增</span><span class="v">3<small>則</small></span><span class="d">上週：9</span><span class="go">看更新清單 ↓</span></a>
-    <a class="stat" href="#list" data-go="law"><span class="k">正式法規</span><span class="v">0<small>則</small></span><span class="d">上週：1</span><span class="go">只看正式法規 ↓</span></a>
+    <a class="stat law" href="#laws" data-go="all"><span class="k">正式法規</span><span class="v">0<small>則</small></span><span class="d">上週：1</span><span class="go">看本期正式法規 ↓</span></a>
     <a class="stat" href="#deadlines" data-go="all"><span class="k">意見徵詢中</span><span class="v">0<small>則</small></span><span class="d">上週：0</span><span class="go">看未來重要日期 ↓</span></a>
     <a class="stat" href="#tracker" data-go="all"><span class="k">有動態的追蹤項目</span><span class="v">2<small>/ 15</small></span><span class="d">上週：3</span><span class="go">看 15 項總覽 ↓</span></a>
   </div>
   <p class="note">本期只收錄讀過官方原文、內容可確定的資訊；只有媒體或次級來源的消息不列入。本期追蹤項目沒有新開放的意見徵詢；仍在徵詢中的 AMLA 草案（<a href="https://www.amla.europa.eu/policy/public-consultations_en">12/23、2027/2/25、2027/2/26 截止</a>）與虛擬資產服務法 8 項子法草案（<a href="https://www.fsc.gov.tw/ch/home.jsp?id=133&amp;parentpath=0,3&amp;mcustomize=lawnotice_view.jsp&amp;dataserno=202611060002&amp;dtable=NoticeLaw">預告期間至 12/16</a>）列在「四、未來重要日期」。</p>
+
+    <div class="law-hl is-empty" id="laws" style="scroll-margin-top:16px">
+    <div class="law-hl-h"><span class="t t-law">正式法規</span><strong>本期正式法規 0 則</strong></div>
+    <p>本期沒有收錄新發布的正式法規；以下更新都是草案、指引、常見問答或新聞稿，還不是正式要求。</p>
+  </div>
 
   <div class="dist">
     <span class="sub">文件類型</span>
@@ -319,7 +346,7 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
       <span><span class="t t-faq">常見問答</span> <span class="num">0</span></span>
       <span><span class="t t-press">新聞稿</span> <span class="num">2</span></span>
     </div>
-    <p class="note">「正式法規」包含已發布的法律、標準與認證規範。草案和新聞稿都還不是正式要求，對客戶說明時請跟正式法規分開講。</p>
+    <p class="note">「正式法規」包含已發布的法律、標準與認證規範。草案和新聞稿都還不是正式要求，對客戶說明時請跟正式法規分開講。U2 是 FATF 政策聲明（Policy Statement），不是 FATF 指引（Guidance），統計上暫列在「指引」。</p>
   </div>
 
   <div class="blk" id="list" style="scroll-margin-top:16px">
@@ -336,8 +363,8 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
       <thead><tr><th>類型</th><th>法規別</th><th>發布機構</th><th>日期</th><th>一句話摘要</th></tr></thead>
       <tbody>
         <tr data-t="press"><td><span class="t t-press">新聞稿</span></td><td class="nowrap">ISMS（資安法）</td><td>金管會</td><td class="num nowrap">12-07</td><td class="sum"><a href="#u1">因應網銀盜轉與壽險個資外洩事件，督促金融業優先檢視對外系統四項重點，資安列為 116 年度金檢重點</a></td></tr>
-        <tr data-t="guide"><td><span class="t t-guide">指引</span></td><td class="nowrap">AML/CFT</td><td>FATF</td><td class="num nowrap">12-07</td><td class="sum"><a href="#u2">首份 FATF 策略對話政策聲明，提出 16 項有效落實風險基礎方法的關鍵原則</a></td></tr>
-        <tr data-t="press"><td><span class="t t-press">新聞稿</span></td><td class="nowrap">AML/CFT、ISMS（資安法）</td><td>金管會</td><td class="num nowrap">12-08</td><td class="sum"><a href="#u3">公布 116 年度金融檢查重點：11 個業別共 111 項，新增 AI 管理，增列公司治理與槓桿信用風險</a></td></tr>
+        <tr data-t="guide"><td><span class="t t-guide">政策聲明</span></td><td class="nowrap">AML/CFT</td><td>FATF</td><td class="num nowrap">12-07</td><td class="sum"><a href="#u2">首份 FATF 策略對話政策聲明，提出 16 項有效落實風險基礎方法的關鍵原則</a></td></tr>
+        <tr data-t="press"><td><span class="t t-press">新聞稿</span></td><td class="nowrap">AML/CFT、ISMS（資安法）</td><td>金管會</td><td class="num nowrap">12-08</td><td class="sum"><a href="#u3">公布 116 年度金融檢查重點：11 個業別共 111 項，新增 AI 管理，增列公司治理與槓桿與信用風險</a></td></tr>
       </tbody>
     </table></div>
   </div>
@@ -362,11 +389,11 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
       <div class="meta"><span>ISMS（資安法）</span><span>金融監督管理委員會</span><span class="num">2026-12-07</span></div>
     </div>
     <div class="card-b">
-      <p class="lead">金管會表示，近期國內發生銀行網路銀行客戶帳戶遭異常轉帳或盜轉，以及壽險公司電子保單下載系統與行動投保建議書系統遭未經授權存取、造成客戶個資外洩等事件。金管會指出，這些事件反映的改善措施已涵蓋於 11 月 26 日發布的「金融業資安防護強化措施」，各金融機構須於年底前完成 14 項自評並提報最近一次董事會審議；金管會將督促金融機構以對外且可接觸客戶個資或資金的系統為優先，儘速全面檢視四項重點。12 月 7 日金管會業務會報並決議將資安列為 116 年度金融檢查重點。</p>
+      <p class="lead">金管會表示，近期國內發生銀行網路銀行客戶帳戶遭異常轉帳或盜轉，以及壽險公司電子保單下載系統與行動投保建議書系統遭未經授權存取、造成客戶個資外洩等事件。金管會指出，這些事件反映的問題，金融機構應採取的改善措施已涵蓋於 11 月 26 日發布的「金融業資安防護強化措施」，各金融機構須於年底前完成 14 項自評並提報最近一次董事會審議；金管會將督促金融機構以對外且可接觸客戶個資或資金的系統為優先，儘速全面檢視四項重點。12 月 7 日金管會業務會報並決議將資安列為 116 年度金融檢查重點。</p>
       <div class="two">
         <div class="blk">
           <span class="sub">跟前一版差在哪</span>
-          <div class="nodiff"><b>新聞稿是第一次發布，沒有前一版。</b>新聞稿說明本次要求檢視的重點已涵蓋於 11 月 26 日「金融業資安防護強化措施」，本則是對辦理中的自評事項指定優先順序與檢視重點，沒有新的法規條文。</div>
+          <div class="nodiff"><b>新聞稿是第一次發布，沒有前一版。</b>新聞稿說明本次要求檢視的重點已涵蓋於 11 月 26 日「金融業資安防護強化措施」，本則是對辦理中的自評事項指定優先順序與檢視重點。</div>
           <span class="sub">要求優先檢視的四項重點（第 2 段第一～四點）</span>
           <ol>
             <li>對外曝險：全面盤點對外連線點，確認非必要服務及維運入口已關閉，已遭利用的重大漏洞（尤其防火牆、VPN 等邊界設備）均已修補</li>
@@ -376,7 +403,7 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
           </ol>
           <span class="sub">配套措施（配套措施第一～四點）</span>
           <ul>
-            <li>研議提升網路銀行及行動銀行轉帳驗證強度，預計明年第 1 季底將非約定轉帳的簡訊 OTP 逐步退場</li>
+            <li>研議提升網路銀行及行動銀行轉帳驗證強度，預計明年第 1 季底將網路銀行及行動銀行非約定轉帳的簡訊 OTP 逐步退場</li>
             <li>協同 F-ISAC 評估導入應用 AI 代理技術的資安漏洞檢測工具</li>
             <li>督導 F-ISAC 研議將聯防範圍擴大至金融業的關鍵供應商</li>
             <li>參與資安署「先進AI資安風險因應小組」</li>
@@ -394,7 +421,7 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
           <ul>
             <li>辦理 14 項自評中的金融機構：以對外且可接觸客戶個資或資金的系統為優先，儘速全面檢視對外曝險、管理介面及非人類身分、身分驗證及個資查詢管控、應變決策時效四項重點，發現缺口立即補強（第 2 段及第一～四點）。</li>
             <li>金融機構董事會：明定資安長及資訊長的責任與相稱職權，預先授權其就已遭利用的漏洞及邊界設備進行緊急處置；自評發現的不足事項要督導限期改善、每季聽取辦理進度，重大事件或風險即時提報（第 3 段）。</li>
-            <li>銀行：金管會已請銀行向存戶宣導勿下載來路不明的 App 或點擊可疑連結；金管會研議提升網路銀行及行動銀行轉帳驗證強度，預計明年第 1 季底將非約定轉帳的簡訊 OTP 逐步退場（配套措施第一點）。</li>
+            <li>銀行：金管會已請銀行向存戶宣導勿下載來路不明的 App 或點擊可疑連結；金管會研議提升網路銀行及行動銀行轉帳驗證強度，預計明年第 1 季底將網路銀行及行動銀行非約定轉帳的簡訊 OTP 逐步退場（配套措施第一點）。</li>
             <li>保險業及證券期貨業：金管會已請其全面盤點 OTP 驗證的業務場景，研議防範身分冒用措施（配套措施第一點）。</li>
           </ul>
         </div>
@@ -411,7 +438,7 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
   <!-- U2 -->
   <article class="card" id="u2" data-t="guide">
     <div class="card-h">
-      <div class="row"><span class="t t-guide">指引</span><span class="uid">#U2</span></div>
+      <div class="row"><span class="t t-guide">政策聲明</span><span class="uid">#U2</span></div>
       <h3>FATF 發布首份策略對話政策聲明：有效落實風險基礎方法的關鍵原則</h3>
       <div class="meta"><span>AML/CFT</span><span>FATF</span><span class="num">2026-12-07</span></div>
     </div>
@@ -424,9 +451,9 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
           <span class="sub">關鍵原則（節錄）</span>
           <ul>
             <li>各國應確保法規架構能支持有效的風險基礎 AML/CFT/CPF 措施，必要時推動法規改革（原則 1，PDF 第 3 頁）</li>
-            <li>主管機關應建立部門層級的動態風險評估流程，民間業者透過回饋機制及時提供風險變化資訊（原則 6，PDF 第 4 頁）</li>
-            <li>主管機關應向民間業者溝通已辨識的低風險領域並提供明確指引；有洗錢／資恐疑慮時不得採簡化措施（原則 10，PDF 第 5 頁）</li>
-            <li>監理機關應採用實地與非實地檢查以外的多元監理工具，必要時運用 SupTech、進階分析與 AI（原則 15，PDF 第 6 頁）</li>
+            <li>主管機關應建立產業（sectoral）層級的動態風險評估流程，民間業者透過回饋機制及時提供風險變化資訊（原則 6，PDF 第 4 頁）</li>
+            <li>主管機關應向民間業者溝通已辨識的低風險領域並提供明確指引；監理機關應勸阻業者在低風險情境採取不必要的繁重措施，但有洗錢／資恐疑慮時不得採簡化措施（原則 10，PDF 第 5 頁）</li>
+            <li>監理計畫除實地與非實地檢查外，應納入多元監理工具，並在適當時運用 SupTech、進階分析與 AI（原則 15，PDF 第 6 頁）</li>
             <li>監理機關應體認風險基礎方法不代表零失誤，區分個別違規與風險評估或抵減不當造成的遵循失敗（原則 16，PDF 第 6 頁）</li>
           </ul>
         </div>
@@ -498,7 +525,7 @@ footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-cont
           <li>本國銀行、壽險公司、產險公司：供應鏈風險管理與雲端服務資安控管（加密及金鑰管理、身分識別與存取、組態安全管理、稽核軌跡與監控）及雲端備份機制列入檢查（PDF 第 11、37–38、41 頁）。</li>
           <li>本國銀行、信用合作社及 VASP：加強查核異常帳戶或交易的同業與異業照會及跨業聯防通報作業（新聞稿第二點）。</li>
           <li>本國銀行：與 VASP 或經評為高風險的第三方支付業者建立業務關係及持續往來期間的強化措施，列入防制洗錢檢查（PDF 第 5 頁）。</li>
-          <li>VASP：利用外部公司系統做客戶 KYC 驗證者，驗證完成後應將留存於外部系統的客戶個資全數刪除；利用外部雲端硬碟及郵件信箱儲存客戶個資者，應訂定使用規範並留存登入存取稽核軌跡（PDF 第 44 頁）。</li>
+          <li>VASP：利用外部公司系統供客戶填寫 AML/CFT 盡職調查問卷並做 KYC 驗證者，驗證完成後應將留存於外部公司系統的客戶個資全數刪除；利用外部公司的雲端硬碟空間及外部郵件信箱儲存客戶個資者，應訂定使用規範並留存登入存取稽核軌跡（PDF 第 44 頁）。</li>
         </ul>
       </div>
       <div class="blk">
