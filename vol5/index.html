@@ -1,0 +1,1049 @@
+<meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>法規更新周報 Vol.5</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+/* Layout: 品牌刊頭（深玉綠帶＋金黃細線）→ 一、這週發生了什麼（數字、類型分布、更新清單）→ 二、單則細節（前後對照、關鍵日期、原文出處、不確定標註）→ 三、15 項總覽 → 四、未來重要日期（跨期累積，每列標出處） */
+:root{
+  --paper:#ffffff; --surface:#f5f8f7; --ink:#16241f; --muted:#5a6863; --line:#dbe3e0;
+  --jade:#0a4c47; --jade-ui:#157b71; --jade-soft:#e4f0ed;--law:#8b1a1a;--law-soft:#fbeaea;
+  --brass:#a9743a; --brass-soft:#f7eedf; --goose:#fbc400;
+  --hi:#b3372e; --hi-soft:#fbe9e7; --lo:#6b7873; --lo-soft:#eef2f0;
+  --unsure:#6a4c9c; --unsure-soft:#f1ebf9;
+  --ins:#e2f1ec; --ins-ink:#0f5c50; --del:#fbe7e4; --del-ink:#9a2f26;
+  --band:#0a4c47; --band-ink:#ffffff; --band-muted:rgba(255,255,255,.72);
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-num:"Inter","Noto Sans TC",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0d1614; --surface:#14201d; --ink:#e3ece8; --muted:#9caca6; --line:#26342f;
+  --jade:#0a4c47; --jade-ui:#5fbcae; --jade-soft:#16302b;--law:#f2a0a0;--law-soft:#3a1a1a;
+  --brass:#d5a46b; --brass-soft:#2f2517; --goose:#fbc400;
+  --hi:#f08b7f; --hi-soft:#3a1f1c; --lo:#9caca6; --lo-soft:#1c2825;
+  --unsure:#bba4ea; --unsure-soft:#29213a;
+  --ins:#143a32; --ins-ink:#8fdcc9; --del:#3d1f1c; --del-ink:#f3a59b;
+  --band:#0a3d39; --band-ink:#ffffff; --band-muted:rgba(255,255,255,.7); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0d1614; --surface:#14201d; --ink:#e3ece8; --muted:#9caca6; --line:#26342f;
+  --jade:#0a4c47; --jade-ui:#5fbcae; --jade-soft:#16302b;--law:#f2a0a0;--law-soft:#3a1a1a;
+  --brass:#d5a46b; --brass-soft:#2f2517; --goose:#fbc400;
+  --hi:#f08b7f; --hi-soft:#3a1f1c; --lo:#9caca6; --lo-soft:#1c2825;
+  --unsure:#bba4ea; --unsure-soft:#29213a;
+  --ins:#143a32; --ins-ink:#8fdcc9; --del:#3d1f1c; --del-ink:#f3a59b;
+  --band:#0a3d39; --band-ink:#ffffff; --band-muted:rgba(255,255,255,.7); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.75}
+.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.in{max-width:1100px;margin:0 auto}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.3}
+a{color:var(--jade-ui);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--goose);outline-offset:2px}
+ul,ol{margin:0;padding-left:1.25em}
+li+li{margin-top:4px}
+.num{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+
+/* masthead */
+.mast{background:var(--band);color:var(--band-ink);border-bottom:4px solid var(--goose)}
+.mast .in{padding-block:22px 26px;display:grid;gap:18px}
+.mast-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.logo{display:block;width:176px;height:auto}
+.mast-tag{font-size:.75rem;letter-spacing:.12em;color:var(--band-muted);border:1px solid rgba(255,255,255,.3);padding:2px 10px;border-radius:2px}
+.mast h1{font-size:clamp(1.8rem,4.6vw,2.6rem);font-weight:900;letter-spacing:.04em}
+.mast-meta{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.85rem;color:var(--band-muted)}
+.mast-meta b{color:var(--band-ink);font-weight:500;font-family:var(--f-num)}
+
+main .in{padding-block:36px 72px;display:grid;gap:56px}
+section.part{display:grid;gap:20px;min-width:0}
+.part-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.part-h .no{font-weight:900;color:var(--brass);font-size:1.05rem}
+.part-h h2{font-size:1.35rem;font-weight:900}
+.part-h small{font-size:.82rem;color:var(--muted)}
+.sub{font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.stat{background:var(--paper);padding:16px 18px;display:grid;gap:2px;align-content:start}
+.stat .k{font-size:.8rem;color:var(--muted)}
+.stat .v{font-family:var(--f-num);font-size:2.3rem;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+.stat .v small{font-size:.95rem;font-weight:500;margin-left:4px;color:var(--muted)}
+.stat .d{font-size:.78rem;color:var(--muted)}
+a.stat{color:inherit;text-decoration:none;transition:background .15s}
+a.stat:hover{background:var(--jade-soft)}
+a.stat .go{font-size:.74rem;color:var(--jade-ui);margin-top:4px}
+a.stat:hover .go{text-decoration:underline}
+.stat.hi .v{color:var(--hi)} .stat.un .v{color:var(--unsure)}
+@media (max-width:720px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.note{font-size:.82rem;color:var(--muted);margin:0}
+
+/* 2026-12-12 起：正式法規要一眼看出來（富民 Vol.3 回饋） */
+a.stat.law{background:var(--law-soft);box-shadow:inset 0 3px 0 var(--law)}
+a.stat.law .k{color:var(--law);font-weight:700}
+a.stat.law .v{color:var(--law)}
+.law-hl{border:2px solid var(--law);border-left-width:6px;background:var(--law-soft);padding:14px 18px;display:grid;gap:10px}
+.law-hl-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.law-hl-h strong{font-size:1.05rem;font-weight:900}
+.law-hl ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.law-hl li{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:4px 12px;align-items:baseline;font-size:.92rem}
+.law-hl li .dt{font-family:var(--f-num);color:var(--muted);font-size:.82rem;white-space:nowrap}
+.law-hl li .who{font-size:.82rem;color:var(--law);font-weight:700;white-space:nowrap}
+.law-hl li a{color:var(--ink);font-weight:700;text-decoration:none}
+.law-hl li a:hover{color:var(--law);text-decoration:underline}
+.law-hl.is-empty{border-style:dashed;border-left-width:6px;background:transparent}
+.law-hl.is-empty p{margin:0;font-size:.9rem;color:var(--muted)}
+@media (max-width:720px){.law-hl li{grid-template-columns:auto minmax(0,1fr)}.law-hl li a{grid-column:1/-1}}
+
+/* type distribution */
+.dist{display:grid;gap:8px}
+.bar{display:flex;height:12px;border-radius:2px;overflow:hidden;background:var(--lo-soft)}
+.bar span{display:block;height:100%}
+.dist-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.82rem;color:var(--muted)}
+.dist-legend .num{color:var(--ink);font-weight:600;margin-left:2px}
+
+/* doc type tags: 正式 solid, 草案 dashed — must read differently at a glance */
+.t{display:inline-flex;align-items:center;font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:2px;white-space:nowrap;border:1.5px solid transparent;line-height:1.6}
+.t-law{background:var(--law);color:var(--paper);border-color:var(--law)}
+.t-draft{background:transparent;color:var(--jade-ui);border:1.5px dashed var(--jade-ui)}
+.t-guide{background:var(--jade-soft);color:var(--jade-ui)}
+.t-faq{background:transparent;color:var(--muted);border-color:var(--line)}
+.t-press{background:var(--lo-soft);color:var(--muted)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.sw-law{background:var(--law)} .sw-draft{background:repeating-linear-gradient(45deg,var(--jade-ui) 0 2px,transparent 2px 4px);outline:1px solid var(--jade-ui)}
+.sw-guide{background:var(--jade-soft);outline:1px solid var(--jade-ui)} .sw-faq{outline:1px solid var(--line)} .sw-press{background:var(--lo)}
+
+/* impact + review */
+.imp{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;font-weight:700;white-space:nowrap}
+.imp::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.imp-hi{color:var(--hi)} .imp-mid{color:var(--brass)} .imp-lo{color:var(--lo)}
+.rv{display:inline-flex;align-items:center;gap:5px;font-size:.76rem;white-space:nowrap;padding:1px 8px;border-radius:999px;border:1px solid currentColor}
+.rv-ai{color:var(--jade-ui)}
+.rv-wait{color:var(--unsure);background:var(--unsure-soft);border-style:dashed}
+.rv-ok{color:var(--paper);background:var(--jade-ui);border-color:var(--jade-ui)}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.filters .lab{font-size:.8rem;color:var(--muted);margin-right:4px}
+.filters button{font:inherit;font-size:.82rem;padding:3px 12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:2px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--jade);border-color:var(--jade);color:#fff}
+
+/* tables */
+.tbl{overflow-x:auto;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.74rem;color:var(--muted);font-weight:500;letter-spacing:.06em;background:var(--surface);white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+.list{min-width:900px}
+.list td.sum a{color:var(--ink);font-weight:500;text-decoration:none}
+.list td.sum a:hover{color:var(--jade-ui);text-decoration:underline}
+.list tr[data-t="law"] td{background:var(--law-soft)}
+.list tr[data-t="law"] td:first-child{box-shadow:inset 4px 0 0 var(--law)}
+.list tr[data-t="law"] td.sum a{font-weight:800}
+.nowrap{white-space:nowrap}
+
+/* update cards */
+.cards{display:grid;gap:18px}
+.card{border:1px solid var(--line);border-left:4px solid var(--lo);background:var(--paper);min-width:0;scroll-margin-top:16px}
+.card[data-imp="hi"]{border-left-color:var(--hi)} .card[data-imp="mid"]{border-left-color:var(--brass)}
+.card[data-t="law"]{border:2px solid var(--law);border-left:6px solid var(--law)}
+.card[data-t="law"] .card-h{background:var(--law-soft)}
+.card-h{padding:16px 20px 14px;display:grid;gap:8px;border-bottom:1px solid var(--line);background:var(--surface)}
+.card-h .row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.card-h h3{font-size:1.12rem;font-weight:900}
+.card-h .meta{font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px}
+.card-h .uid{font-family:var(--f-num);font-size:.75rem;color:var(--muted);margin-left:auto}
+.card-b{padding:16px 20px 18px;display:grid;gap:18px}
+.lead{margin:0;font-weight:500;max-width:72ch}
+.blk{display:grid;gap:8px;min-width:0;align-content:start}
+.two{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px 28px}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+
+/* diff */
+.diff{min-width:620px;font-size:.86rem}
+.diff th:first-child{width:150px}
+.diff td{line-height:1.7}
+.diff .loc{font-size:.76rem;color:var(--muted);display:block;margin-top:2px}
+.op{display:inline-block;font-size:.7rem;font-weight:700;padding:0 6px;border-radius:2px;margin-bottom:4px}
+.op-add{background:var(--ins);color:var(--ins-ink)} .op-mod{background:var(--brass-soft);color:var(--brass)} .op-del{background:var(--del);color:var(--del-ink)}
+ins{background:var(--ins);color:var(--ins-ink);text-decoration:none;padding:0 2px;border-radius:2px}
+del{background:var(--del);color:var(--del-ink);text-decoration:line-through;text-decoration-thickness:1px;padding:0 2px;border-radius:2px}
+.empty-side{color:var(--muted);font-style:normal}
+.nodiff{border:1px dashed var(--line);padding:10px 14px;font-size:.86rem;color:var(--muted);background:var(--surface)}
+.nodiff b{color:var(--ink);font-weight:700}
+
+/* key dates */
+dl.dates{margin:0;display:grid;grid-template-columns:auto 1fr;border:1px solid var(--line)}
+dl.dates dt,dl.dates dd{margin:0;padding:8px 12px;border-bottom:1px solid var(--line);font-size:.86rem}
+dl.dates dt{color:var(--muted);background:var(--surface);white-space:nowrap}
+dl.dates dt:last-of-type,dl.dates dd:last-of-type{border-bottom:0}
+dl.dates .num{font-weight:600}
+.soon{color:var(--hi);font-weight:700}
+
+/* sources */
+.srcs{display:grid;gap:6px;font-size:.84rem;margin:0;padding:0;list-style:none}
+.srcs li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:baseline}
+.srcs li+li{margin-top:0}
+.src{font-size:.68rem;font-weight:700;padding:0 5px;border-radius:2px;white-space:nowrap}
+.s-off{background:var(--jade-soft);color:var(--jade-ui)} .s-sec{background:var(--lo-soft);color:var(--lo)} .s-unv{background:var(--unsure-soft);color:var(--unsure)}
+.pin{display:block;color:var(--muted);font-size:.8rem}
+.pin b{color:var(--ink);font-weight:500}
+
+/* AI uncertainty marking */
+.uns{background:var(--unsure-soft);color:inherit;border-bottom:1.5px dashed var(--unsure);padding:0 2px;cursor:help}
+.uns::after{content:"待確認";font-size:.62rem;font-weight:700;color:var(--unsure);margin-left:3px;vertical-align:super;letter-spacing:.04em}
+.ask{border:1px dashed var(--unsure);background:var(--unsure-soft);padding:10px 14px;font-size:.86rem;display:grid;gap:4px}
+.ask .sub{color:var(--unsure)}
+
+/* tracker + timeline */
+.track{min-width:720px}
+.st{font-size:.74rem;padding:0 7px;border:1px solid currentColor;border-radius:2px;white-space:nowrap}
+.st-new{color:var(--jade-ui)} .st-rec{color:var(--brass)} .st-none{color:var(--lo)}
+.tl{border:1px solid var(--line)}
+.tl>div{display:grid;grid-template-columns:150px 110px minmax(0,1fr);gap:12px;padding:9px 14px;border-bottom:1px solid var(--line);align-items:baseline;font-size:.88rem}
+.tl>div:last-child{border-bottom:0}
+.tl .d{font-family:var(--f-num);font-weight:600;font-variant-numeric:tabular-nums}
+.tl .w{font-size:.8rem;color:var(--muted)}
+.tl .is-soon .d{color:var(--hi)}
+.tl a{font-size:.78rem;margin-left:6px;white-space:nowrap}
+.tl .org{font-size:.7rem;color:var(--muted);border:1px solid var(--line);border-radius:2px;padding:0 6px;margin-left:8px;white-space:nowrap}
+.tl .org a{margin-left:0;font-size:inherit}
+@media (max-width:640px){.tl>div{grid-template-columns:1fr;gap:2px}}
+
+.log{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.log section{border:1px solid var(--line);padding:14px 18px;min-width:0}
+.log h3{font-size:.95rem;font-weight:700;margin-bottom:8px}
+.log ul{font-size:.88rem}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.8rem;color:var(--muted);align-items:center}
+footer.foot{border-top:1px solid var(--line);font-size:.78rem;color:var(--muted)}
+footer.foot .in{padding-block:16px 28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+/* ===== 手機版（≤640px）：表格改卡片、細節預設收合 ===== */
+.fold-btn{display:none}
+@media (max-width:640px){
+  main .in{padding-block:24px 48px;gap:40px}
+  .mast .in{padding-block:16px 18px;gap:12px}
+  .logo{width:140px}
+  .mast h1{font-size:1.7rem}
+  .stat{padding:12px 14px}
+  .stat .v{font-size:1.9rem}
+  .legend{display:none}
+  /* 更新清單 → 卡片 */
+  .tbl:has(.list){border:0;overflow:visible}
+  .list{min-width:0}
+  .list thead{display:none}
+  .list,.list tbody{display:block}
+  .list tr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .list tr[hidden]{display:none}
+  .list td{padding:0;border:0}
+  .list td:nth-child(1){order:1}
+  .list td:nth-child(4){order:2;margin-left:auto;color:var(--muted);font-size:.8rem}
+  .list td.sum{order:3;flex-basis:100%;font-size:.95rem;line-height:1.55}
+  .list td:nth-child(2),.list td:nth-child(3){order:4;font-size:.78rem;color:var(--muted)}
+  /* 單則細節：預設收合 */
+  .card{border-left-width:3px}
+  .card-h{padding:12px 14px;gap:6px}
+  .card-h h3{font-size:1.02rem}
+  .card-h .rv{display:none}
+  .card-b{padding:12px 14px 14px;gap:14px}
+  .two{gap:14px}
+  .card.folded .card-b>*:not(.lead):not(.fold-btn){display:none}
+  .card.folded .lead{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .fold-btn{display:block;font:inherit;font-size:.85rem;color:var(--jade-ui);background:var(--jade-soft);border:0;border-radius:2px;padding:8px 12px;text-align:center;cursor:pointer;width:100%}
+  /* 前後對照 → 上下堆疊 */
+  .tbl:has(.diff),.tbl:has(.track){border:0;overflow:visible}
+  .diff,.track{min-width:0}
+  .diff thead,.track thead{display:none}
+  .diff,.diff tbody,.diff tr,.diff td{display:block}
+  .diff tr{border:1px solid var(--line);margin-bottom:8px}
+  .diff td{border:0;padding:6px 10px}
+  .diff td:first-child{background:var(--surface)}
+  .diff td[data-label]:not(:first-child)::before{content:attr(data-label);display:block;font-size:.7rem;color:var(--muted)}
+  dl.dates dt{white-space:normal}
+  /* 15 項總覽 → 精簡列 */
+  .track,.track tbody{display:block}
+  .track tr{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .track td{padding:0;border:0}
+  .track td:nth-child(3){grid-column:1/-1;font-size:.85rem;color:var(--muted)}
+  .track td:nth-child(4){display:none}
+  .track td:empty{display:none}
+}
+/* issue-nav */
+.issue-nav{display:flex;flex-wrap:wrap;gap:10px}
+.issue-nav a{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 16px;border-radius:999px;font-size:.88rem;font-weight:600;text-decoration:none;transition:background .15s,color .15s}
+.mast .issue-nav a{color:var(--band-ink);border:1px solid var(--goose)}
+.mast .issue-nav a:hover,.mast .issue-nav a:focus-visible{background:var(--goose);color:#16241f}
+.foot .issue-nav{flex-basis:100%;margin-bottom:6px}
+.foot .issue-nav a{color:var(--jade-ui);border:1px solid var(--line);font-size:.85rem}
+.foot .issue-nav a:hover,.foot .issue-nav a:focus-visible{background:var(--jade-soft)}
+</style>
+
+<header class="mast gut">
+  <div class="in">
+    <div class="mast-top">
+      <svg class="logo" role="img" aria-label="RISKMANCER 思維風險管理顧問" width="192" height="37" viewBox="0 0 192 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_4628_1011)">
+<path d="M18.54 -0.000424786C8.54778 -0.137486 0.226322 7.97523 0.0069966 18.0851C-0.128469 24.3051 2.76792 29.8398 7.30279 33.2924C8.45747 34.1735 9.1477 35.5376 9.1477 36.9996H11.8893V35.8313V32.829V17.6805C13.5858 17.9481 15.1727 18.6986 16.4628 19.8539C15.1017 21.8119 14.3535 24.1485 14.3276 26.5633C14.3083 28.7302 15.9661 30.5773 18.1078 30.6817C20.372 30.7861 22.2556 28.9521 22.2556 26.6743C22.2556 24.2202 21.5009 21.8445 20.1204 19.8539C21.4106 18.6986 22.9975 17.9481 24.694 17.6805V32.8355V35.8378V37.0061H27.4356C27.4356 35.5506 28.1193 34.18 29.2676 33.3054C33.7057 29.9311 36.5763 24.5596 36.5763 18.5094C36.5698 8.36684 28.5193 0.136636 18.54 -0.000424786ZM18.2884 27.9078C17.6175 27.9078 17.0692 27.3531 17.0692 26.6743C17.0692 25.0557 17.495 23.4827 18.2884 22.0991C19.0818 23.4762 19.5076 25.0557 19.5076 26.6743C19.5076 27.3531 18.9593 27.9078 18.2884 27.9078ZM27.4291 31.2169V14.8022H26.0616C23.2168 14.8022 20.4817 15.853 18.3594 17.7262L18.2949 17.6478L18.2239 17.7262C16.1016 15.853 13.3665 14.8022 10.5217 14.8022H9.15415V31.2169C5.27725 28.3582 2.75501 23.7242 2.75501 18.5028C2.75501 9.81577 9.71537 2.77996 18.3013 2.77996C26.8873 2.77996 33.8412 9.8223 33.8412 18.5028C33.8283 23.7307 31.306 28.3582 27.4291 31.2169Z" fill="#fbc400"/>
+<path d="M5.6123 13.1905C4.94142 14.8287 4.57373 16.6235 4.57373 18.5032H6.12836C6.43155 16.9238 6.96696 15.4357 7.69589 14.0651L5.6123 13.1905Z" fill="#fbc400"/>
+<path d="M18.2877 6.20038V4.62744C13.5335 4.62744 9.347 7.07496 6.88281 10.7952L8.90835 12.1658C11.1468 9.12435 14.4689 6.95096 18.2877 6.20038Z" fill="#fbc400"/>
+<path d="M45.7163 28.5087V8.4978H50.2705C53.6056 8.4978 55.2699 10.4558 55.2699 14.3719C55.2699 15.5532 55.0892 16.5518 54.728 17.3807C54.3668 18.203 53.7346 18.8688 52.825 19.3779L55.8827 28.5153H52.8831L50.2447 19.9718H48.5482V28.5153H45.7163V28.5087ZM48.5482 11.1933V17.4329H50.1609C50.6576 17.4329 51.0575 17.3611 51.3543 17.224C51.651 17.0804 51.8832 16.8846 52.0509 16.617C52.1993 16.356 52.3025 16.0296 52.3541 15.6446C52.4122 15.2595 52.438 14.8157 52.438 14.3066C52.438 13.7975 52.4122 13.3537 52.3541 12.9686C52.2961 12.5835 52.1864 12.2507 52.0187 11.97C51.6639 11.4479 50.9995 11.1803 50.019 11.1803H48.5482V11.1933Z" fill="#fbc400"/>
+<path d="M64.4173 8.4978H61.5854V28.5087H64.4173V8.4978Z" fill="#fbc400"/>
+<path d="M79.8475 14.2544H77.0157V13.6082C77.0157 12.9556 76.8608 12.3878 76.5576 11.9113C76.2545 11.4348 75.7384 11.1934 75.0159 11.1934C74.6289 11.1934 74.3128 11.2652 74.0741 11.4153C73.8354 11.5654 73.6355 11.7547 73.4935 11.9766C73.3452 12.2181 73.242 12.4987 73.1904 12.8055C73.1323 13.1122 73.1065 13.4386 73.1065 13.7779C73.1065 14.1695 73.1194 14.5024 73.1517 14.7635C73.1775 15.0245 73.2484 15.2595 73.3581 15.4684C73.4677 15.6772 73.629 15.8534 73.8419 16.0036C74.0548 16.1537 74.345 16.3038 74.7192 16.4539L76.8866 17.322C77.5124 17.5634 78.0284 17.8506 78.4155 18.177C78.8025 18.5033 79.1121 18.8818 79.3315 19.3126C79.5379 19.7629 79.6734 20.272 79.7508 20.8464C79.8217 21.4207 79.8604 22.0669 79.8604 22.7979C79.8604 23.6398 79.7766 24.423 79.6089 25.1475C79.4411 25.8654 79.1767 26.4789 78.8025 26.988C78.4155 27.5102 77.9059 27.9279 77.2737 28.2281C76.6415 28.5283 75.8739 28.6785 74.9708 28.6785C74.287 28.6785 73.6484 28.5544 73.0549 28.313C72.4614 28.0715 71.9518 27.7321 71.5261 27.3013C71.1003 26.8706 70.7649 26.368 70.5133 25.8002C70.2617 25.2258 70.1392 24.6058 70.1392 23.9335V22.8631H72.971V23.7638C72.971 24.286 73.1259 24.7624 73.429 25.1867C73.7322 25.6109 74.2483 25.8197 74.9708 25.8197C75.4546 25.8197 75.8287 25.748 76.0932 25.6109C76.3641 25.4673 76.5706 25.2715 76.7189 25.0039C76.8673 24.7428 76.9576 24.4296 76.9834 24.0641C77.0092 23.6986 77.0286 23.2939 77.0286 22.8436C77.0286 22.3214 77.0092 21.8907 76.9705 21.5513C76.9318 21.2119 76.8608 20.9443 76.7447 20.7354C76.6157 20.5266 76.4415 20.3634 76.2287 20.2263C76.0158 20.0958 75.732 19.9588 75.3836 19.8021L73.3581 18.9602C72.1324 18.4576 71.3132 17.7854 70.9003 16.9499C70.481 16.1145 70.2746 15.0702 70.2746 13.8171C70.2746 13.0665 70.3778 12.3551 70.5778 11.6829C70.7842 11.0106 71.0874 10.4297 71.4938 9.94023C71.8809 9.45072 72.3776 9.06565 72.9775 8.77195C73.5774 8.48477 74.2999 8.33466 75.132 8.33466C75.8352 8.33466 76.4802 8.46519 77.0608 8.72626C77.6414 8.98733 78.151 9.33324 78.5767 9.76401C79.4282 10.6647 79.854 11.6959 79.854 12.8577V14.2544H79.8475Z" fill="#fbc400"/>
+<path d="M85.5498 28.5087V8.49127H88.3817V17.6287H88.4397L92.5747 8.49127H95.413L91.549 16.5061L96.1355 28.5087H93.1359L89.9105 19.6259L88.3817 22.5237V28.5087H85.5498Z" fill="#fbc400"/>
+<path d="M101.838 28.5087V8.49127H104.56L108.198 19.0907H108.256L111.862 8.49127H114.617V28.5087H111.785V16.3364H111.727L108.921 24.9386H107.502L104.728 16.3364H104.67V28.5087H101.838Z" fill="#fbc400"/>
+<path d="M120.319 28.5087L124.738 8.4978H127.099L131.518 28.5087H128.686L127.854 24.2076H123.99L123.158 28.5087H120.319ZM127.318 21.5056L125.931 14.2544H125.873L124.487 21.5056H127.318Z" fill="#fbc400"/>
+<path d="M137.22 28.5087V8.49127H139.942L144.219 20.5527H144.277V8.49127H147.109V28.5087H144.439L140.11 16.48H140.052V28.5087H137.22Z" fill="#fbc400"/>
+<path d="M161.978 22.8044V24.0445C161.978 24.6645 161.862 25.2519 161.63 25.8002C161.398 26.3549 161.082 26.8444 160.669 27.2752C160.262 27.706 159.785 28.0454 159.237 28.2999C158.688 28.5544 158.101 28.6784 157.469 28.6784C156.934 28.6784 156.385 28.6067 155.831 28.4565C155.276 28.3064 154.773 28.0454 154.328 27.6668C153.883 27.2948 153.515 26.8118 153.231 26.2179C152.941 25.6305 152.799 24.8734 152.799 23.9531V12.936C152.799 12.2833 152.908 11.6698 153.134 11.1085C153.354 10.5472 153.67 10.0577 154.076 9.64652C154.482 9.23534 154.973 8.909 155.534 8.67404C156.102 8.43908 156.727 8.32159 157.411 8.32159C158.746 8.32159 159.83 8.76541 160.662 9.63999C161.069 10.0708 161.391 10.5798 161.623 11.1738C161.856 11.7612 161.972 12.4073 161.972 13.0992V14.2218H159.14V13.2689C159.14 12.7076 158.985 12.218 158.669 11.8069C158.353 11.3957 157.927 11.1868 157.392 11.1868C156.689 11.1868 156.218 11.4087 155.992 11.846C155.76 12.2898 155.644 12.8446 155.644 13.5169V23.7573C155.644 24.3382 155.766 24.8277 156.018 25.2193C156.269 25.6109 156.714 25.8067 157.366 25.8067C157.553 25.8067 157.753 25.7741 157.966 25.7088C158.179 25.6435 158.379 25.5391 158.566 25.389C158.734 25.2389 158.869 25.0365 158.985 24.7689C159.095 24.5079 159.153 24.1815 159.153 23.7834V22.7979H161.978V22.8044Z" fill="#fbc400"/>
+<path d="M167.681 28.5087V8.49127H176.125V11.1933H170.519V17.0674H175.409V19.7629H170.519V25.6435H176.125V28.5087H167.681Z" fill="#fbc400"/>
+<path d="M181.833 28.5087V8.4978H186.388C189.723 8.4978 191.387 10.4558 191.387 14.3719C191.387 15.5532 191.206 16.5518 190.845 17.3807C190.484 18.203 189.852 18.8688 188.942 19.3779L192 28.5153H189L186.362 19.9718H184.665V28.5153H181.833V28.5087ZM184.665 11.1933V17.4329H186.278C186.775 17.4329 187.175 17.3611 187.471 17.224C187.768 17.0804 188 16.8846 188.168 16.617C188.317 16.356 188.42 16.0296 188.471 15.6446C188.529 15.2595 188.555 14.8157 188.555 14.3066C188.555 13.7975 188.529 13.3537 188.471 12.9686C188.413 12.5835 188.304 12.2507 188.136 11.97C187.781 11.4479 187.117 11.1803 186.136 11.1803H184.665V11.1933Z" fill="#fbc400"/>
+</g>
+<defs>
+<clipPath id="clip0_4628_1011">
+<rect width="192" height="37" fill="#fbc400"/>
+</clipPath>
+</defs>
+</svg>
+      <span class="mast-tag">供內部使用</span>
+    </div>
+    <h1>法規更新周報</h1>
+    <div class="mast-meta">
+      <span>期號 <b>Vol.5</b></span>
+      <span>發布 <b>2026-12-19</b></span>
+      <span>涵蓋期間 <b>2026-12-12 – 12-19</b></span>
+      <span>追蹤 <b>15</b> 項法規／標準</span>
+    </div>
+    <nav class="issue-nav" aria-label="其他期數"><a class="issue-prev" href="../vol4/">&larr; 上一期 Vol.4</a></nav>
+  </div>
+</header>
+
+<main class="gut">
+<div class="in">
+
+<!-- ============ 一、這週發生了什麼 ============ -->
+<section class="part" id="week">
+  <div class="part-h"><span class="no">一</span><h2>這週發生了什麼</h2><small>只算發布、生效或公告日期落在 12/12–12/19 的文件</small></div>
+
+  <div class="stats">
+    <a class="stat" href="#list" data-go="all"><span class="k">本週新增</span><span class="v">9<small>則</small></span><span class="d">上週：3</span><span class="go">看更新清單 ↓</span></a>
+    <a class="stat law" href="#laws" data-go="all"><span class="k">正式法規</span><span class="v">1<small>則</small></span><span class="d">上週：0</span><span class="go">看本期正式法規 ↓</span></a>
+    <a class="stat" href="#list" data-go="draft"><span class="k">意見徵詢中</span><span class="v">2<small>則</small></span><span class="d">上週：0</span><span class="go">只看草案 ↓</span></a>
+    <a class="stat" href="#tracker" data-go="all"><span class="k">有動態的追蹤項目</span><span class="v">7<small>/ 15</small></span><span class="d">上週：2</span><span class="go">看 15 項總覽 ↓</span></a>
+  </div>
+  <p class="note">本期只收錄讀過官方原文、內容可確定的資訊；只有媒體或次級來源的消息不列入。本期新開放的意見徵詢有 2 則：TAF「管理系統驗證機構認證方案服務手冊」第 15 版草案（<a href="https://www.taftw.org.tw/news/accredited/verification-agency/TSTafNews-000928/">徵詢至 2026-12-28</a>，見 <a href="#u2">U2</a>）與 AMLA 風險因子指引草案（<a href="https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en">徵詢至 2027-03-19</a>，見 <a href="#u9">U9</a>）。</p>
+
+  <div class="law-hl" id="laws" style="scroll-margin-top:16px">
+    <div class="law-hl-h"><span class="t t-law">正式法規</span><strong>本期正式法規 1 則</strong></div>
+    <ul>
+      <li><span class="dt">12-14</span><span class="who">TAF｜ISO 42001</span><a href="#u1">發行「人工智慧管理系統驗證機構認證規範（ISO/IEC 42006:2025）」TAF-MS-AC01 第 1 版，公告自 2027-01-01 起實施</a></li>
+    </ul>
+  </div>
+
+  <div class="dist">
+    <span class="sub">文件類型</span>
+    <div class="bar" role="img" aria-label="正式法規 1 則、草案 2 則、指引 0 則、常見問答 0 則、新聞稿 6 則">
+      <span class="sw-law" style="width:11.11%"></span><span class="sw-draft" style="width:22.22%"></span><span class="sw-press" style="width:66.67%"></span>
+    </div>
+    <div class="dist-legend">
+      <span><span class="t t-law">正式法規</span> <span class="num">1</span></span>
+      <span><span class="t t-draft">草案</span> <span class="num">2</span></span>
+      <span><span class="t t-guide">指引</span> <span class="num">0</span></span>
+      <span><span class="t t-faq">常見問答</span> <span class="num">0</span></span>
+      <span><span class="t t-press">新聞稿</span> <span class="num">6</span></span>
+    </div>
+    <p class="note">「正式法規」包含已發布的法律、標準與認證規範。草案和新聞稿都還不是正式要求，對客戶說明時請跟正式法規分開講。U3（平台升級與使用手冊）、U4（主題風險報告）、U6（訪談文章）、U7（相互評鑑報告）不是法規或指引，統計上列在「新聞稿」。</p>
+  </div>
+
+  <div class="blk" id="list" style="scroll-margin-top:16px">
+    <div class="filters" role="group" aria-label="依文件類型篩選">
+      <span class="lab">篩選</span>
+      <button type="button" id="f-all" data-t="all" aria-pressed="true">全部</button>
+      <button type="button" id="f-law" data-t="law" aria-pressed="false">正式法規</button>
+      <button type="button" id="f-draft" data-t="draft" aria-pressed="false">草案</button>
+      <button type="button" id="f-guide" data-t="guide" aria-pressed="false">指引</button>
+      <button type="button" id="f-faq" data-t="faq" aria-pressed="false">常見問答</button>
+      <button type="button" id="f-press" data-t="press" aria-pressed="false">新聞稿</button>
+    </div>
+    <div class="tbl"><table class="list">
+      <thead><tr><th>類型</th><th>法規別</th><th>發布機構</th><th>日期</th><th>一句話摘要</th></tr></thead>
+      <tbody>
+        <tr data-t="law"><td><span class="t t-law">正式法規</span></td><td class="nowrap">ISO 42001</td><td>TAF</td><td class="num nowrap">12-14</td><td class="sum"><a href="#u1">發行 ISO/IEC 42006 認證規範 TAF-MS-AC01 第 1 版：驗證機構不得向 42001 客戶提供 AI、資安、資料保護等管理系統諮詢</a></td></tr>
+        <tr data-t="draft"><td><span class="t t-draft">草案</span></td><td class="nowrap">ISO 9001、27001、27701、42001</td><td>TAF</td><td class="num nowrap">12-14</td><td class="sum"><a href="#u2">管理系統驗證機構認證方案服務手冊第 15 版草案，徵詢至 12/28；證書持有組織應同意 TAF 現場見證</a></td></tr>
+        <tr data-t="press"><td><span class="t t-press">新聞稿</span></td><td class="nowrap">CRA</td><td>ENISA</td><td class="num nowrap">12-15</td><td class="sum"><a href="#u3">CRA 單一通報平台（SRP）升級為 1.6 版，AR 使用手冊同步更新</a></td></tr>
+        <tr data-t="press"><td><span class="t t-press">新聞稿</span></td><td class="nowrap">AML/CFT</td><td>EU AMLA</td><td class="num nowrap">12-15</td><td class="sum"><a href="#u4">2026 年加密資產業洗錢／資恐主題風險報告：詐欺為最主要威脅，監理做法仍不一致</a></td></tr>
+        <tr data-t="press"><td><span class="t t-press">新聞稿</span></td><td class="nowrap">ISO 42001</td><td>數位發展部</td><td class="num nowrap">12-15</td><td class="sum"><a href="#u5">勞動部依 AI 風險分類框架發布雇主運用 AI 指引，數發部目標明年 6 月底前完成首輪法規調適盤點</a></td></tr>
+        <tr data-t="press"><td><span class="t t-press">新聞稿</span></td><td class="nowrap">CRA</td><td>CEN-CENELEC</td><td class="num nowrap">12-16</td><td class="sum"><a href="#u6">已出版首批支援 CRA 的標準 EN 40000-1-2；漏洞處理標準 FprEN 40000-1-3 預計 1 月出版</a></td></tr>
+        <tr data-t="press"><td><span class="t t-press">新聞稿</span></td><td class="nowrap">AML/CFT</td><td>FATF／GAFILAT</td><td class="num nowrap">12-17</td><td class="sum"><a href="#u7">墨西哥相互評鑑報告發布，列入加強追蹤，VASP 監理被指為重大弱點</a></td></tr>
+        <tr data-t="press"><td><span class="t t-press">新聞稿</span></td><td class="nowrap">ISMS（資安法）</td><td>數發部資安署</td><td class="num nowrap">12-17</td><td class="sum"><a href="#u8">推動風險導向弱點處置期限評估指引：4 項指標、16 種風險類型，建議修補期限 3、14、60 天</a></td></tr>
+        <tr data-t="draft"><td><span class="t t-draft">草案</span></td><td class="nowrap">AML/CFT</td><td>EU AMLA</td><td class="num nowrap">12-18</td><td class="sum"><a href="#u9">風險因子與可疑徵兆指引草案（整合 7 項授權），徵詢至 2027-03-19，2/5 公聽會</a></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- ============ 二、單則更新的細節 ============ -->
+<section class="part" id="detail">
+  <div class="part-h"><span class="no">二</span><h2>單則更新的細節</h2></div>
+  <div class="legend">
+    <span>標註方式：</span>
+    <span><ins>新增文字</ins></span>
+    <span><del>刪除文字</del></span>
+  </div>
+
+  <div class="cards">
+
+  <!-- U1 -->
+  <article class="card" id="u1" data-t="law">
+    <div class="card-h">
+      <div class="row"><span class="t t-law">正式法規</span><span class="uid">#U1</span></div>
+      <h3>TAF 發行「人工智慧管理系統驗證機構認證規範（ISO/IEC 42006:2025）」TAF-MS-AC01 第 1 版</h3>
+      <div class="meta"><span>ISO 42001</span><span>財團法人全國認證基金會（TAF）</span><span class="num">發行 2026-12-14</span><span class="num">公告頁更新 2026-12-17</span></div>
+    </div>
+    <div class="card-b">
+      <p class="lead">TAF 公告於 2026 年 12 月 14 日發行 TAF-MS-AC01 第 1 版及自評表 TAF-MS-AF01 第 1 版，自 2027 年 1 月 1 日起實施，制定原因是「因應人工智慧管理系統驗證方案開放」。文件前言載明全文與 ISO/IEC 42006:2025 等同（PDF 第 2 頁）；第 1 條範圍說明本規範是 ISO/IEC 17021-1 之外、驗證機構辦理 ISO/IEC 42001 稽核與驗證時的附加要求（PDF 第 4 頁）。</p>
+      <div class="two">
+        <div class="blk">
+          <span class="sub">跟前一版差在哪</span>
+          <div class="nodiff"><b>新訂文件第 1 版，沒有前一版。</b>公告第二點寫明「因應人工智慧管理系統驗證方案開放，新訂相關文件」；前言寫明參照 ISO/IEC 42006:2025 訂定、內容等同，涉及認證詮釋以英文版為主（PDF 第 2 頁）。</div>
+          <span class="sub">重點條文</span>
+          <ul>
+            <li>利益衝突：除 ISO/IEC 17021-1 第 5.2.5 條外，驗證機構不應向其 ISO/IEC 42001 驗證客戶提供人工智慧、資訊安全、資料保護或風險管理相關管理系統的諮詢；也不應對受驗證客戶進行任何內部稽核（5.2.2.1、5.2.2.3，PDF 第 5 頁）</li>
+            <li>稽核員遴選：資訊科技或資料保護至少 4 年全職實務經驗，其中至少 1 年為 AI 系統相關經驗；完成至少 24 小時含 AIMS 稽核與稽核管理的訓練（7.2.2.2 b、c，PDF 第 12 頁）</li>
+            <li>稽核小組組長：須曾參與由執行過至少 3 次 ISO/IEC 42001 稽核的 AIMS 稽核員所做的追查稽核；本標準發布年度起至多兩年過渡期內，可用參與至少 3 次 ISO/IEC 27001 稽核取代（7.2.2.3，PDF 第 12 頁）</li>
+            <li>驗證文件：須載明驗證所依據的適用性聲明（SoA）版本；AIMS 證書不得用於授權將其資訊標示於產品、過程及服務（8.2.2，PDF 第 13 頁）</li>
+            <li>稽核時間：追查稽核每年總時間約為初次驗證稽核時間的三分之一；重新驗證稽核不得少於三分之二；表 A.1 算出的總稽核時間應視為最低限度（附錄 A.4–A.6，PDF 第 24 頁）</li>
+          </ul>
+        </div>
+        <div class="blk">
+          <span class="sub">關鍵日期</span>
+          <dl class="dates">
+            <dt>發行</dt><dd class="num">2026-12-14（公告第一點）</dd>
+            <dt>公告頁更新</dt><dd class="num">2026-12-17</dd>
+            <dt>實施</dt><dd><span class="num">2027-01-01</span> 起（公告第一點）；PDF 各頁頁首印「實施日期：2026 年 12 月 31 日」（PDF 第 4 頁起）</dd>
+            <dt>組長資格過渡期</dt><dd>本標準發布年度起至多兩年（7.2.2.3）</dd>
+          </dl>
+          <span class="sub">對客戶的影響</span>
+          <ul>
+            <li>申請 ISO/IEC 42001 驗證的組織：驗證範圍由適用性聲明定義，須涵蓋與 AI 系統相關的所有重要過程與風險（9.1.3，PDF 第 14 頁）。</li>
+            <li>申請 ISO/IEC 42001 驗證的組織：稽核前要告知驗證機構哪些 AIMS 資訊因機密無法提供（例如原始碼、原始資料）；驗證機構判定沒有這些資料就無法適切稽核時，在取得適切存取權限前不會進行驗證稽核（8.4.2，PDF 第 13–14 頁）。</li>
+            <li>已取得 ISO/IEC 42001 驗證的組織：追查稽核報告會記載先前不符合事項的處理、SoA 版本及前次稽核後的重大變更（9.6.2.2，PDF 第 18 頁）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="blk">
+        <span class="sub">原文出處</span>
+        <ul class="srcs">
+          <li><span class="src s-off">官方</span><span><a href="https://www.taftw.org.tw/news/accredited/verification-agency/TSTafNews-000931/">TAF 公告：發行 TAF-MS-AC01 第 1 版及 TAF-MS-AF01 第 1 版</a><span class="pin"><b>第一點</b>（12/14 發行、2027-01-01 起實施）；<b>第二點</b>（因應方案開放新訂）；<b>第三點</b>（下載方式）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://accreditation.taftw.org.tw/taf/public/papersManagement/docDownLoad.action?docId=2c908a81a265dfa001a27e8da9220dd3">TAF-MS-AC01(1) 全文（PDF，TAF 文件專區）</a><span class="pin"><b>PDF 第 2 頁</b>（前言）；<b>PDF 第 4 頁</b>（頁首實施日期、第 1 條範圍）；<b>PDF 第 5 頁</b>（5.2.2）；<b>PDF 第 12 頁</b>（7.2.2.2、7.2.2.3）；<b>PDF 第 13–14 頁</b>（8.2.2、8.4.2、9.1.3）；<b>PDF 第 18 頁</b>（9.6.2.2）；<b>PDF 第 24 頁</b>（附錄 A.4–A.6）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://www.taftw.org.tw/document/scheme/msv/">TAF 文件專區：ISO/IEC 17021-1 管理系統驗證機構</a><span class="pin"><b>「服務手冊與認證規範」表</b>（TAF-MS-AC01(1)、日期 2026-12-14）</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- U2 -->
+  <article class="card" id="u2" data-t="draft">
+    <div class="card-h">
+      <div class="row"><span class="t t-draft">草案</span><span class="uid">#U2</span></div>
+      <h3>TAF「管理系統驗證機構認證方案服務手冊（TAF-MS-M01）」第 15 版草案公開徵詢</h3>
+      <div class="meta"><span>ISO 9001、ISO 27001、ISO 27701、ISO 42001（管理系統驗證）</span><span>財團法人全國認證基金會（TAF）</span><span class="num">2026-12-14</span></div>
+    </div>
+    <div class="card-b">
+      <p class="lead">TAF 為配合認證業務發展與 Global ACI 整併，並依實務作業及權利義務規章調整內容，修訂 TAF-MS-M01 為第 15 版，草案徵詢意見至 2026 年 12 月 28 日。TAF 同時公布修訂草案對照表（第 14 版 1150427 vs. 第 15 版草案），修訂涵蓋申請要求、風險管理、見證評鑑、驗證機構遵守事項，以及暫時終止、減列、終止等處置細則；「認證領域」名詞定義的例示也增列人工智慧管理系統（對照表 PDF 第 2 頁）。</p>
+      <div class="blk">
+        <span class="sub">跟前一版差在哪（節錄 5 處，依 TAF 修訂草案對照表）</span>
+        <div class="tbl"><table class="diff">
+          <thead><tr><th>條文</th><th>第 14 版（1150427）</th><th>第 15 版草案</th></tr></thead>
+          <tbody>
+            <tr><td><span class="op op-mod">修改</span><br>第一部分 1.1.3.3(3)<span class="loc">初次申請要求｜對照表 PDF 第 5 頁</span></td>
+              <td>應於申請認證時或於本會執行評鑑前，提送與申請範圍相關之內部稽核及管理審查執行紀錄。</td>
+              <td>應於申請認證時或於本會執行評鑑前，提送與申請範圍相關之內部稽核及管理審查執行紀錄，<ins>以及公正性管理與維護分析資料，並包括下述內容(但不限於)：a.機構法人實體及執行驗證活動之部門與顧問/輔導公司/訓練機構間之業務關係。b.機構負責人、管理階層、驗證活動參與人員…與顧問/輔導公司/訓練機構間之關係。</ins></td></tr>
+            <tr><td><span class="op op-mod">修改</span><br>第一部分 1.4 風險管理<span class="loc">原 1.2.3 評鑑規劃案｜對照表 PDF 第 6 頁</span></td>
+              <td>本會對於管理系統驗證機構之評鑑規劃案納入認證管理風險考量，並採滾動式管理方式…前述風險考量包含…海外證書…得採不事先通知查核</td>
+              <td>1.4 風險管理…風險考量至少包含…<ins>驗證客戶(人員)是否曾發生違規</ins>…<ins>提供境外驗證及已驗證客戶(即已驗證人員)數量</ins>…本會依據前述風險考量監督管理，並得採不事先通知逕赴驗證機構查核，<ins>驗證機構不得拒絕</ins>。</td></tr>
+            <tr><td><span class="op op-mod">修改</span><br>第二部分 2.2.11.1 見證評鑑<span class="loc">原 2.2.11.4｜對照表 PDF 第 10 頁</span></td>
+              <td>…驗證機構提出驗證客戶取消本會認證之驗證…不得再核發同一驗證客戶同系統之驗證證書…</td>
+              <td><ins>驗證機構核發跨境證書者，本會原則上於認證週期內至少安排 1 場次見證評鑑</ins>…於驗證客戶取消本會認證驗證證書 <ins>3 年內</ins>，驗證機構不得再核發同一驗證客戶同系統於本會認證的驗證證書。<ins>另，該等驗證客戶如有轉至其他本會認證的驗證機構，該驗證客戶將列為被優先見證抽樣對象。</ins></td></tr>
+            <tr><td><span class="op op-mod">修改</span><br>第三部分 3.1.1 遵守事項<span class="loc">對照表 PDF 第 13 頁</span></td>
+              <td>3.1.1.10 應與已認證之驗證證書持有者…協議…<br>3.1.1.11 …認證機構係指本會或 <del>IAF MLA 會員</del>…</td>
+              <td>3.1.1.9 …已認證之驗證證書持有者(組織)<ins>應同意本會評鑑小組於組織之現場見證驗證機構之稽核小組執行驗證作業，不得無故拒絕或拖延。</ins><br>3.1.1.10 …認證機構係指本會或 <ins>Global ACI 會員</ins>。<br><ins>3.1.1.15 驗證機構應依 Global ACI 規定，於 Global CertSeach 網站上傳並定期更新驗證機構客戶名錄上傳資料。</ins></td></tr>
+            <tr><td><span class="op op-add">新增</span><br>第三部分 3.6.5 暫時終止認證<span class="loc">對照表 PDF 第 17 頁</span></td>
+              <td><span class="empty-side">（無舊版細節規範）</span></td>
+              <td><ins>3.6.5.2 驗證機構應即時將事由及結果，個別通知前述範圍受影響之驗證通過之客戶、受影響之第三人，如涉及相關主管機關應一併通知，不得無故延誤。通知義務之履行期間最長不得超過 30 日(日曆天)…</ins></td></tr>
+          </tbody>
+        </table></div>
+        <p class="note">表中文字摘自 TAF 公布的「修訂草案對照表」（製表日期 2026/12/14），「…」為對照表原有的節略。對照表共 22 頁，其餘修訂見原文。</p>
+      </div>
+      <div class="two">
+        <div class="blk">
+          <span class="sub">對客戶的影響</span>
+          <ul>
+            <li>申請 TAF 認證的管理系統驗證機構：申請時要提交公正性管理與維護分析資料，包含機構與顧問／輔導公司／訓練機構間的業務關係，以及負責人、管理階層、驗證活動參與人員與這些公司間的關係（1.1.3.3(3)，對照表 PDF 第 5 頁）。</li>
+            <li>持有 TAF 認證驗證證書的組織：草案規定證書持有組織應同意 TAF 評鑑小組到組織現場見證驗證機構的稽核，不得無故拒絕或拖延（3.1.1.9，對照表 PDF 第 13 頁）。</li>
+            <li>在 TAF 已通知抽樣或已提供見證評鑑計畫後取消 TAF 認證驗證的驗證客戶：取消後 3 年內，原驗證機構不得再核發同一客戶同系統的 TAF 認證證書；該客戶轉到其他 TAF 認證驗證機構時，列為優先見證抽樣對象（2.2.11.1，對照表 PDF 第 10 頁）。</li>
+            <li>被 TAF 暫時終止、減列、終止或撤銷認證範圍的驗證機構：須在 30 日內個別通知受影響的驗證通過客戶；減列、終止或撤銷者，自通知生效日起 6 個月內廢止已核發、具 TAF 認證標誌的驗證證書（3.6.5.2、3.6.7.1–3.6.7.2、3.6.8.1–3.6.8.2，對照表 PDF 第 17、19、21 頁）。</li>
+          </ul>
+        </div>
+        <div class="blk">
+          <span class="sub">關鍵日期</span>
+          <dl class="dates">
+            <dt>公告徵詢</dt><dd class="num">2026-12-14</dd>
+            <dt>徵詢截止</dt><dd><span class="num soon">2026-12-28</span>（公告第二點）</dd>
+            <dt>實施日</dt><dd>草案封面寫「2027 年 X 月 X 日」，尚未訂定（草案 PDF 第 1 頁）</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="blk">
+        <span class="sub">原文出處</span>
+        <ul class="srcs">
+          <li><span class="src s-off">官方</span><span><a href="https://www.taftw.org.tw/news/accredited/verification-agency/TSTafNews-000928/">TAF 公告：TAF-MS-M01 修訂為第 15 版，公開徵詢意見</a><span class="pin"><b>第一點</b>（修訂原因、草案位於文件討論區）；<b>第二點</b>（徵詢至 2026-12-28）；<b>第三點</b>（意見提交方式）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://accreditation.taftw.org.tw/taf/public/papersManagement/listPapersManagementDocExaOp.action">TAF 文件討論區（文件審查／公開徵詢）</a><span class="pin"><b>TAF-MS-M01(15)</b>（審查期間 2026/12/14～2026/12/28）；<b>修訂草案對照表</b>：<b>PDF 第 2 頁</b>（3.6 名詞定義—認證領域）、<b>第 5 頁</b>（1.1.3.3）、<b>第 6 頁</b>（1.4）、<b>第 10 頁</b>（2.2.11.1）、<b>第 13 頁</b>（3.1.1）、<b>第 17、19、21 頁</b>（3.6.5、3.6.7、3.6.8）；草案 <b>PDF 第 1 頁</b>（實施日期 2027 年 X 月 X 日）</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- U3 -->
+  <article class="card" id="u3" data-t="press">
+    <div class="card-h">
+      <div class="row"><span class="t t-press">新聞稿</span><span class="uid">#U3</span></div>
+      <h3>ENISA：CRA 單一通報平台（SRP）升級為 1.6 版，AR 使用手冊更新</h3>
+      <div class="meta"><span>CRA</span><span>歐盟網路安全局（ENISA）</span><span class="num">2026-12-15</span></div>
+    </div>
+    <div class="card-b">
+      <p class="lead">ENISA 在 SRP 頁面公告：2026 年 12 月 15 日 CRA SRP 升級為 1.6 版，網站上的說明文件正在更新，請留意各文件發布日期，最準確的仍是 FAQ 與 AR 使用手冊。AR 使用手冊頁面同日標示「Last updated: 15 December 2026 - version 1.6」，手冊封面標示「V1.6、PHASE 2、DECEMBER 2026」。</p>
+      <div class="two">
+        <div class="blk">
+          <span class="sub">跟前一版差在哪</span>
+          <div class="nodiff"><b>官方頁面沒有提供前一版手冊或變更說明。</b>手冊頁面只提供 1.6 版下載，SRP 頁面只寫明已升級、文件更新中，所以不做前後對照。</div>
+          <span class="sub">手冊內容（節錄）</span>
+          <ul>
+            <li>自 2026-09-11 起，SRP 支援製造商依 CRA 第 14 條的強制通報；第 15 條的自願通報不在平台初版提供，將於後續階段加入（1.2，PDF 第 5 頁）</li>
+            <li>通報由 AR 送交被指定為協調者的 CSIRT，同時提供給 ENISA（1.2，PDF 第 5 頁）</li>
+            <li>一則通報分三步提交：Early Warning、72-hour Notification、Final Report；Final Report 提交後 AR 不能再編輯（4.7.1，PDF 第 42–43 頁）</li>
+          </ul>
+        </div>
+        <div class="blk">
+          <span class="sub">關鍵日期</span>
+          <dl class="dates">
+            <dt>平台升級 1.6 版</dt><dd class="num">2026-12-15</dd>
+            <dt>手冊 1.6 版更新</dt><dd class="num">2026-12-15</dd>
+            <dt>其他說明文件更新完成</dt><dd>公告未載明</dd>
+          </dl>
+          <span class="sub">對客戶的影響</span>
+          <ul>
+            <li>在歐盟市場提供數位元素產品的製造商：主動被利用漏洞與重大事件的強制通報經 SRP 提交（SRP 頁第 3 段；手冊 1.2，PDF 第 5 頁）。</li>
+            <li>製造商指派的 AR（Assigned Representatives）：平台已升級、說明文件更新中，操作時要看文件發布日期，並以 FAQ 與 AR 使用手冊為準（SRP 頁「Get Started」段 Note）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="blk">
+        <span class="sub">原文出處</span>
+        <ul class="srcs">
+          <li><span class="src s-off">官方</span><span><a href="https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp">ENISA：Single Reporting Platform (SRP)</a><span class="pin"><b>第 3 段</b>（2026-09-11 起經 SRP 強制通報）；<b>「Get Started」段 Note</b>（12/15 升級 1.6 版、文件更新中、以 FAQ 與手冊為準）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/cra-srp-ar-user-manual">ENISA：CRA SRP - AR User Manual</a><span class="pin"><b>頁面末段</b>（Last updated: 15 December 2026 - version 1.6）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://www.enisa.europa.eu/sites/default/files/2026-12/SRP%20-%20User%20Manual%20-%20ARs%20v1.6.pdf">SRP – AR User Manual v1.6（PDF）</a><span class="pin"><b>PDF 第 1 頁</b>（封面 V1.6、PHASE 2、DECEMBER 2026）；<b>PDF 第 5 頁</b>（1.1、1.2）；<b>PDF 第 42–43 頁</b>（4.7.1、表 3）</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- U4 -->
+  <article class="card" id="u4" data-t="press">
+    <div class="card-h">
+      <div class="row"><span class="t t-press">新聞稿</span><span class="uid">#U4</span></div>
+      <h3>AMLA 發布 2026 年歐盟加密資產業洗錢／資恐主題風險報告</h3>
+      <div class="meta"><span>AML/CFT</span><span>歐盟反洗錢局（AMLA）</span><span class="num">2026-12-15</span></div>
+    </div>
+    <div class="card-b">
+      <p class="lead">AMLA 發布 2026 年加密資產業洗錢／資恐主題風險報告，資料來自各國監理機關、FIU，並輔以區塊鏈分析及其他來源。報告指出詐欺是最普遍的威脅，各會員國監理做法仍有很大差異，加密資產業者的控制缺失增加暴險。報告提出的優先行動對象包括各國主管機關與民間業者。</p>
+      <div class="two">
+        <div class="blk">
+          <span class="sub">跟前一版差在哪</span>
+          <div class="nodiff"><b>新發布的主題風險報告，官方頁面沒有提供前一版。</b></div>
+          <span class="sub">報告重點（背景說明）</span>
+          <ul>
+            <li>截至 2026-07-01，27 個歐盟／EEA 國家共核准 296 家 CASP，約 55% 集中在德國、法國、荷蘭、馬爾他與賽普勒斯（背景說明 PDF 第 1 頁）</li>
+            <li>詐欺是分析來源中最主要的威脅，其次是制裁相關風險；穩定幣占已辨識不法暴險的最大比重（背景說明 PDF 第 1 頁「01」）</li>
+            <li>監理機關發現的反覆缺失：客戶盡職調查、實質受益人驗證、交易監控、治理與可疑交易申報（背景說明 PDF 第 2 頁「03」）</li>
+            <li>35% 的 FIU 難以從跨境營運的 CASP 取得資料（背景說明 PDF 第 2 頁「04」）</li>
+          </ul>
+        </div>
+        <div class="blk">
+          <span class="sub">關鍵日期</span>
+          <dl class="dates">
+            <dt>發布日</dt><dd class="num">2026-12-15</dd>
+            <dt>區塊鏈分析 webinar 報名截止</dt><dd><span class="num soon">2027-01-06</span>（新聞頁）</dd>
+            <dt>區塊鏈分析 webinar</dt><dd><span class="num soon">2027-01-13</span> 14:00–15:00 CET（新聞頁）</dd>
+          </dl>
+          <span class="sub">對客戶的影響</span>
+          <ul>
+            <li>歐盟境內的加密資產業者：報告列出監理機關發現的反覆缺失（客戶盡職調查、實質受益人驗證、交易監控、治理、可疑交易申報），以及較高風險領域（跨境營運、未經授權的穩定幣、加密 ATM 與卡片、對加密業者提供的服務）（背景說明 PDF 第 2 頁「03」）。</li>
+            <li>歐盟境內產業提供者、科技公司及加密資產業者：AMLA 將辦區塊鏈分析 webinar，須在 2027-01-06 前報名，AMLA 依名額與相關性審核（新聞頁「Strengthening blockchain analytics capabilities」段）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="blk">
+        <span class="sub">原文出處</span>
+        <ul class="srcs">
+          <li><span class="src s-off">官方</span><span><a href="https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en">AMLA：AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector</a><span class="pin"><b>第 1 段</b>（發布報告）；<b>「Key risks and priorities for action」段</b>（資料來源、詐欺、監理差異、優先行動對象）；<b>「Strengthening blockchain analytics capabilities」段</b>（webinar 日期與報名）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://www.amla.europa.eu/document/download/d120aeb5-9504-4374-b2c3-493603bf4bab_en?filename=Crypto%20Report%20Backgrounder.pdf">Crypto Report Backgrounder（PDF）</a><span class="pin"><b>PDF 第 1 頁</b>（296 家 CASP、「01」）；<b>PDF 第 2 頁</b>（「03」「04」）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://www.amla.europa.eu/document/download/00d9be1c-3d28-4781-addc-9cb3cb8587c3_en?filename=AMLA%27s%202026%20Thematic%20Risk%20Report%20MLTF%20threats%20and%20vulnerabilities%20in%20the%20EU%20crypto-asset%20sector.pdf">AMLA's 2026 Thematic Risk Report（PDF 全文）</a></span></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- U5 -->
+  <article class="card" id="u5" data-t="press">
+    <div class="card-h">
+      <div class="row"><span class="t t-press">新聞稿</span><span class="uid">#U5</span></div>
+      <h3>數發部：勞動部依「人工智慧風險分類框架」發布雇主運用 AI 指引</h3>
+      <div class="meta"><span>ISO 42001（AI 治理）</span><span>數位發展部（數位策略司）</span><span class="num">2026-12-15</span></div>
+    </div>
+    <div class="card-b">
+      <p class="lead">數發部新聞稿說明，勞動部是推動「人工智慧風險分類框架」的 8 個優先部會之一，依框架訂定並發布「雇主運用人工智慧之勞動權益保障指引」。《人工智慧基本法》於 115 年 1 月施行，數發部 7 月發布該框架，並提供線上 AI 風險管理措施檢核系統與一對一諮詢，目標明年 6 月底前完成首輪法規調適盤點。</p>
+      <div class="two">
+        <div class="blk">
+          <span class="sub">跟前一版差在哪</span>
+          <div class="nodiff"><b>新聞稿是第一次發布，沒有前一版。</b></div>
+          <span class="sub">勞動部指引重點（新聞稿所述）</span>
+          <ul>
+            <li>五項原則：透明化、隱私及個人資料保護、人為決策與監督、勞資溝通與對話、就業權益維護與再就業（倒數第 1 段）</li>
+            <li>聚焦四類情形：就業歧視、隱私及個資保護、職業安全衛生、勞動契約的成立或終止（倒數第 1 段）</li>
+            <li>數發部依勞動部回饋修正檢核工具，並提供供應商責任、人機協作安全規範等建議納入指引（第 5 段）</li>
+          </ul>
+        </div>
+        <div class="blk">
+          <span class="sub">關鍵日期</span>
+          <dl class="dates">
+            <dt>發稿日</dt><dd class="num">2026-12-15</dd>
+            <dt>首輪法規調適盤點</dt><dd>目標明年 6 月底前完成（第 2 段）</dd>
+          </dl>
+          <span class="sub">對客戶的影響</span>
+          <ul>
+            <li>運用 AI 的雇主：依勞動部指引，涉及錄取、考核、陞遷或解僱等重要事項時，最終仍宜由人員判斷，並由雇主負責；指引不增加企業新的法定義務（倒數第 1 段）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="blk">
+        <span class="sub">原文出處</span>
+        <ul class="srcs">
+          <li><span class="src s-off">官方</span><span><a href="https://moda.gov.tw/press/press-releases/21822">數發部新聞稿：數發部攜手勞動部落實AI風險分類框架 協作治理助企業與勞工放心用AI</a><span class="pin"><b>第 1 段</b>（指引發布、8 個優先部會）；<b>第 2 段</b>（AI 基本法施行、框架 7 月發布、檢核系統、明年 6 月底前盤點）；<b>第 5 段</b>（供應商責任等建議）；<b>倒數第 1 段</b>（勞動部指引五項原則、四類情形、不增加新法定義務）</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- U6 -->
+  <article class="card" id="u6" data-t="press">
+    <div class="card-h">
+      <div class="row"><span class="t t-press">新聞稿</span><span class="uid">#U6</span></div>
+      <h3>CEN-CENELEC：已出版首批支援 CRA 的歐洲標準</h3>
+      <div class="meta"><span>CRA</span><span>CEN-CENELEC</span><span class="num">2026-12-16</span></div>
+    </div>
+    <div class="card-b">
+      <p class="lead">CEN-CENELEC 發布專訪文章，文中說明 CEN 與 CENELEC 已出版首批支援 CRA 的標準。EN 40000-1-2 定義製造商為主張開發、建置與維護安全產品，必須落實的 security-by-design-and-default 一般原則與活動；FprEN 40000-1-3 將於 1 月出版，預定引用於歐盟公報，將是唯一處理 CRA 附件 I 第 II 部分漏洞處理義務的歐洲標準。</p>
+      <div class="two">
+        <div class="blk">
+          <span class="sub">跟前一版差在哪</span>
+          <div class="nodiff"><b>訪談文章，沒有前一版。</b>文章未列出 EN 40000-1-2 的出版日期。</div>
+        </div>
+        <div class="blk">
+          <span class="sub">關鍵日期</span>
+          <dl class="dates">
+            <dt>文章發布</dt><dd class="num">2026-12-16</dd>
+            <dt>FprEN 40000-1-3 出版</dt><dd>原文寫「will be published in January」（第 3 問答）</dd>
+            <dt>CRA 產品可在歐盟上市</dt><dd>文中提到 2027-12-11 之後（第 3 問答）</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="blk">
+        <span class="sub">對客戶的影響</span>
+        <ul>
+          <li>數位元素產品製造商：EN 40000-1-2 定義了主張開發、建置與維護安全產品所須落實的 security-by-design-and-default 原則與活動（第 2 問答）。</li>
+          <li>數位元素產品製造商：FprEN 40000-1-3 處理 CRA 附件 I 第 II 部分的漏洞處理義務，預定引用於歐盟公報（第 3 問答）。</li>
+        </ul>
+      </div>
+      <div class="blk">
+        <span class="sub">原文出處</span>
+        <ul class="srcs">
+          <li><span class="src s-off">官方</span><span><a href="https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-16-cra-interview/">CEN-CENELEC：How European Standards support the Cyber Resilience Act: An interview with Ben Kokx</a><span class="pin"><b>導言</b>（已出版首批支援 CRA 的標準）；<b>第 2 問答</b>（EN 40000-1-2）；<b>第 3 問答</b>（FprEN 40000-1-3、1 月出版、引用於公報、2027-12-11）</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- U7 -->
+  <article class="card" id="u7" data-t="press">
+    <div class="card-h">
+      <div class="row"><span class="t t-press">新聞稿</span><span class="uid">#U7</span></div>
+      <h3>FATF／GAFILAT 發布墨西哥相互評鑑報告</h3>
+      <div class="meta"><span>AML/CFT</span><span>FATF、GAFILAT</span><span class="num">2026-12-17</span></div>
+    </div>
+    <div class="card-b">
+      <p class="lead">FATF 與 GAFILAT 公布墨西哥相互評鑑報告（實地評鑑 2026 年 3 月）。報告肯定金融情報與國際合作，但指出墨西哥須強化處理組織犯罪與貪腐產生的洗錢風險。依效能與技術遵循評等，墨西哥列入加強追蹤，並須在三年內完成關鍵建議行動。</p>
+      <div class="two">
+        <div class="blk">
+          <span class="sub">跟前一版差在哪</span>
+          <div class="nodiff"><b>新發布的相互評鑑報告，發布頁沒有提供前一輪報告的比較。</b></div>
+          <span class="sub">報告重點（發布頁 Key findings）</span>
+          <ul>
+            <li>VASP 的規範與監理仍不完善，構成重大弱點（IO.3/IO.4 段）</li>
+            <li>多數指定之非金融事業或人員對洗錢／資恐風險了解有限，多以規則導向而非風險基礎方式執行 AML 控制（IO.3/IO.4 段）</li>
+            <li>已立法建立實質受益人登記，但尚未運作（IO.5 段）</li>
+            <li>關鍵建議行動包括對非金融業建立風險基礎監理、確保公司架構透明、把沒收列為明確政策目標（Further action 段）</li>
+          </ul>
+        </div>
+        <div class="blk">
+          <span class="sub">關鍵日期</span>
+          <dl class="dates">
+            <dt>發布日</dt><dd class="num">2026-12-17</dd>
+            <dt>實地評鑑</dt><dd>2026 年 3 月</dd>
+            <dt>關鍵建議行動</dt><dd>三年內完成（Further action 段）</dd>
+          </dl>
+          <span class="sub">對客戶的影響</span>
+          <ul>
+            <li>墨西哥的金融機構：報告指出大型金融機構較其他金融機構了解義務、預防措施執行較有效，但實質受益人資訊品質與可疑交易申報仍有弱點（IO.3/IO.4 段）。</li>
+            <li>墨西哥的非金融事業或人員：關鍵建議行動要求對其建立風險基礎監理（Further action 段）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="blk">
+        <span class="sub">原文出處</span>
+        <ul class="srcs">
+          <li><span class="src s-off">官方</span><span><a href="https://www.fatf-gafi.org/en/publications/Mutualevaluations/mexico-mer-2026.html">FATF：FATF/GAFILAT Mutual Evaluation Report of Mexico 2026</a><span class="pin"><b>第 1、2 段</b>（2026-12-17、2026 年 3 月實地評鑑、整體結論）；<b>Key findings：IO.3/IO.4、IO.5 段</b>；<b>Further action 段</b>（三年內關鍵建議行動、加強追蹤）</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- U8 -->
+  <article class="card" id="u8" data-t="press">
+    <div class="card-h">
+      <div class="row"><span class="t t-press">新聞稿</span><span class="uid">#U8</span></div>
+      <h3>資安署推動「各機關基於風險導向之弱點處置期限評估指引」</h3>
+      <div class="meta"><span>ISMS（資安法）</span><span>數位發展部資通安全署</span><span class="num">2026-12-17</span></div>
+    </div>
+    <div class="card-b">
+      <p class="lead">資安署新聞稿說明，指引以「資訊資產曝露於公眾網路情形」「弱點已知被利用」「弱點能否被自動化利用」「弱點遭利用後對資訊資產之技術影響程度」4 項核心指標，將弱點收斂為 16 種風險類型，分別建議修補期限 3 天、14 天、60 天或待下次系統更新。指引參酌 CISA 今年 6 月發布的 BOD 26-04 資安指令研訂。</p>
+      <div class="two">
+        <div class="blk">
+          <span class="sub">跟前一版差在哪</span>
+          <div class="nodiff"><b>本則是新聞稿，指引本身先前已公開。</b>資安署「AI 資安」專區的指引頁面建立日期為 2026-11-06、更新日期為 2026-11-13；本期是 12/17 的推廣新聞稿。</div>
+          <span class="sub">新聞稿與指引頁重點</span>
+          <ul>
+            <li>弱點處置不限於安裝更新，可採關閉服務、停用資產、網段隔離、零信任存取控制、代理伺服器過濾、虛擬修補等緩解與補償措施，並依風險與環境變化重新評估（第 4 段）</li>
+            <li>「曝露於公眾網路」判斷重點是外部能否經網際網路存取該資產或利用其弱點，未配置公眾 IP、位於反向代理後方，只要可經反向代理、埠轉發、NAT 連入，仍屬曝露（指引頁常見問題一）</li>
+            <li>3 項指標資訊可從資安署／國家資通安全研究院警訊、NVD 的 SSVC 頁籤、CISA Vulnrichment、CISA KEV 等管道查詢（指引頁常見問題二）</li>
+          </ul>
+        </div>
+        <div class="blk">
+          <span class="sub">關鍵日期</span>
+          <dl class="dates">
+            <dt>新聞稿</dt><dd class="num">2026-12-17</dd>
+            <dt>指引頁建立</dt><dd class="num">2026-11-06（指引頁）</dd>
+            <dt>施行日</dt><dd>公告未載明</dd>
+          </dl>
+          <span class="sub">對客戶的影響</span>
+          <ul>
+            <li>各機關：資安署呼籲將指引納入機關 ISMS 及日常弱點管理作業，落實風險評估、優先處置及持續追蹤（第 5 段）。</li>
+            <li>民間企業：資安署歡迎參考運用，強化企業資訊資產弱點管理（第 5 段）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="blk">
+        <span class="sub">原文出處</span>
+        <ul class="srcs">
+          <li><span class="src s-off">官方</span><span><a href="https://moda.gov.tw/ACS/press/news/press/21834">資安署新聞稿：AI加速網路攻擊 資安署推動風險導向弱點管理</a><span class="pin"><b>第 2 段</b>（4 項指標、16 種風險類型、3／14／60 天）；<b>第 3 段</b>（參酌 BOD 26-04）；<b>第 4 段</b>（緩解與補償措施）；<b>第 5 段</b>（納入 ISMS、歡迎民間參考）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://moda.gov.tw/ACS/operations/aisec/21256">資安署 AI 資安專區：各機關基於風險導向之弱點處置期限評估指引</a><span class="pin"><b>摘要說明</b>；<b>常見問題一、二</b>；<b>頁尾</b>（建立日期 2026-11-06、更新日期 2026-11-13）</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- U9 -->
+  <article class="card" id="u9" data-t="draft">
+    <div class="card-h">
+      <div class="row"><span class="t t-draft">草案</span><span class="uid">#U9</span></div>
+      <h3>AMLA 風險因子與可疑徵兆指引草案公開徵詢</h3>
+      <div class="meta"><span>AML/CFT</span><span>歐盟反洗錢局（AMLA）</span><span class="num">2026-12-18</span></div>
+    </div>
+    <div class="card-b">
+      <p class="lead">AMLA 公布風險因子指引草案，把 AMLR（Regulation (EU) 2024/1624）第 20(3)、32(1)、34(5)、37(3)、40(2)、42(2)、69(5) 條共 7 項授權整合成單一指引，涵蓋各類義務機構的風險變數與風險因子、政治曝險人物、資產達 5,000 萬歐元客戶的判斷、歐盟以外地區風險、CASP 通匯與自託管地址，以及可疑活動徵兆，另設非營利組織風險專章。徵詢至 2027 年 3 月 19 日。</p>
+      <div class="two">
+        <div class="blk">
+          <span class="sub">跟前一版差在哪</span>
+          <div class="nodiff"><b>新草案，沒有前一版。</b>AMLA 說明草案盡可能以 EBA 既有的 ML/TF 風險因子指引與 travel rule 指引為基礎，並把指引擴及非金融業，首次提供涵蓋所有行業的歐盟層級風險因子共同框架（PDF 第 9 頁）；定稿公布時會另發公告，說明取代哪些 EBA 指引（PDF 第 11 頁）。</div>
+          <span class="sub">草案條文重點</span>
+          <ul>
+            <li>架構分四部分：橫向風險因子、各業別風險因子（只需參考適用本業者）、特定風險與高風險情境、可疑活動徵兆（3.5，PDF 第 12 頁）</li>
+            <li>CASP 涉及自託管地址的轉帳，應判斷金額是否達 1,000 歐元（以轉帳當時匯率換算，不含手續費），並在政策程序中訂明換算方法、保存匯率紀錄（第 9 節第 9–10 段，PDF 第 109–110 頁）</li>
+            <li>判斷自託管地址是否由客戶擁有或控制，至少採一種方法：符合 AMLR 的臨櫃或非臨櫃驗證、在該地址與 CASP 帳戶間轉送 CASP 設定的預設金額（建議用最小單位）、以該地址金鑰簽署特定訊息，或其他可靠技術方法（第 9 節第 11 段，PDF 第 110 頁）</li>
+            <li>非營利組織專章：協助義務機構辨識個別 NPO 的風險並採取相稱措施，而不是以限制服務來規避風險（3.1，PDF 第 8 頁）</li>
+          </ul>
+        </div>
+        <div class="blk">
+          <span class="sub">關鍵日期</span>
+          <dl class="dates">
+            <dt>開始徵詢</dt><dd class="num">2026-12-18</dd>
+            <dt>公聽會</dt><dd><span class="num soon">2027-02-05</span> 09:30–12:30 CET（活動頁）</dd>
+            <dt>徵詢截止</dt><dd><span class="num">2027-03-19</span> 23:59 CET（徵詢頁；PDF 第 4 頁 1.1）</dd>
+            <dt>適用日</dt><dd>草案寫 [dd.mm.yyyy]，尚未訂定；AMLR 第 3 條第 3 項 (n)、(o) 款義務機構自 2029-07-10 起適用（PDF 第 20 頁 3.1）</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="blk">
+        <span class="sub">對客戶的影響</span>
+        <ul>
+          <li>歐盟金融與非金融業義務機構：草案提供建立業務關係或進行臨時性交易時要考量的風險因子；各業別部分只需參考適用於本業者（PDF 第 12 頁 3.5；PDF 第 17 頁 2.1）。</li>
+          <li>歐盟加密資產服務提供者（CASP）：與自託管地址往來達 1,000 歐元時，須依草案方法驗證地址歸屬，並把歐元換算方法與白名單管理流程寫入政策程序（第 9 節第 9–14 段，PDF 第 109–110 頁）。</li>
+          <li>與非營利組織往來的義務機構：草案專章協助評估個別 NPO 風險，採取相稱措施（3.1，PDF 第 8 頁）。</li>
+          <li>AMLR 第 3 條第 3 項 (n)、(o) 款義務機構：指引自 2029-07-10 起對其適用（PDF 第 20 頁 3.1）。</li>
+        </ul>
+      </div>
+      <div class="blk">
+        <span class="sub">原文出處</span>
+        <ul class="srcs">
+          <li><span class="src s-off">官方</span><span><a href="https://www.amla.europa.eu/document/download/5a2e28b8-70b7-4d39-adec-dd539f02d62e_en?filename=Consultation%20paper%20Guidelines%20on%20risk%20factors.pdf">Consultation Paper – Draft Guidelines on risk factors（PDF）</a><span class="pin"><b>PDF 第 4 頁</b>（1.1 截止日）；<b>PDF 第 8 頁</b>（3.1 七項授權、NPO 專章）；<b>PDF 第 9 頁</b>（以 EBA 指引為基礎、擴及非金融業）；<b>PDF 第 11–12 頁</b>（3.4、3.5）；<b>PDF 第 17 頁</b>（指引 2.1）；<b>PDF 第 20 頁</b>（指引 3.1、3.2）；<b>PDF 第 108–110 頁</b>（第 9 節第 1–14 段）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en">AMLA：Consultation on draft Guidelines on risk factors</a><span class="pin"><b>Details</b>（2026-12-18 開始、2027-03-19 23:59 CET 截止）；<b>Public hearing 段</b></span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://www.amla.europa.eu/press-release-amla-consults-new-eu-wide-risk-factor-guidelines_en">AMLA 新聞稿：AMLA consults on new EU-wide risk factor guidelines</a><span class="pin"><b>第 1–3 段</b>（七項授權、涵蓋範圍）；<b>「Views from all sectors welcome」段</b>（公聽會 2 月 5 日 09:30–12:30 CET）</span></span></li>
+          <li><span class="src s-off">官方</span><span><a href="https://www.amla.europa.eu/events/public-hearing-draft-guidelines-risk-factors-2027-02-05_en">AMLA 活動頁：Public Hearing on the draft Guidelines on risk factors</a><span class="pin"><b>活動時間</b>（Friday 5 February 2027, 09:30–12:30 CET）</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <p class="nodiff" id="empty" hidden>這個類型本週沒有更新。</p>
+  </div>
+</section>
+
+<!-- ============ 三、15 項追蹤總覽 ============ -->
+<section class="part" id="tracker">
+  <div class="part-h"><span class="no">三</span><h2>15 項追蹤總覽</h2></div>
+  <div class="tbl"><table class="track">
+    <thead><tr><th>項目</th><th>本期狀態</th><th>本期更新摘要</th><th>本週更新</th></tr></thead>
+    <tbody>
+      <tr><td class="nowrap"><b>AML/CFT</b></td><td><span class="st st-new">本期有動態</span></td><td>AMLA 發布加密資產業主題風險報告；AMLA 風險因子指引草案徵詢至 2027-03-19；FATF／GAFILAT 發布墨西哥相互評鑑報告</td><td><a href="#u4">U4</a> <a href="#u7">U7</a> <a href="#u9">U9</a></td></tr>
+      <tr><td class="nowrap"><b>CMMC</b></td><td><span class="st st-none">本期未收錄更新</span></td><td></td><td>—</td></tr>
+      <tr><td class="nowrap"><b>CRA</b></td><td><span class="st st-new">本期有動態</span></td><td>ENISA SRP 升級 1.6 版、AR 使用手冊更新；CEN-CENELEC 說明已出版首批支援 CRA 的標準</td><td><a href="#u3">U3</a> <a href="#u6">U6</a></td></tr>
+      <tr><td class="nowrap"><b>IEC 62443-4-1</b></td><td><span class="st st-none">本期未收錄更新</span></td><td></td><td>—</td></tr>
+      <tr><td class="nowrap"><b>ISMS（資安法）</b></td><td><span class="st st-new">本期有動態</span></td><td>資安署推動風險導向弱點處置期限評估指引，呼籲納入 ISMS</td><td><a href="#u8">U8</a></td></tr>
+      <tr><td class="nowrap"><b>ISO 9001</b></td><td><span class="st st-new">本期有動態</span></td><td>TAF 管理系統驗證機構認證方案服務手冊第 15 版草案徵詢至 12/28</td><td><a href="#u2">U2</a></td></tr>
+      <tr><td class="nowrap"><b>ISO 13485</b></td><td><span class="st st-none">本期未收錄更新</span></td><td></td><td>—</td></tr>
+      <tr><td class="nowrap"><b>ISO 27001</b></td><td><span class="st st-new">本期有動態</span></td><td>TAF 管理系統驗證機構認證方案服務手冊第 15 版草案徵詢至 12/28</td><td><a href="#u2">U2</a></td></tr>
+      <tr><td class="nowrap"><b>ISO 27017</b></td><td><span class="st st-none">本期未收錄更新</span></td><td></td><td>—</td></tr>
+      <tr><td class="nowrap"><b>ISO 27018</b></td><td><span class="st st-none">本期未收錄更新</span></td><td></td><td>—</td></tr>
+      <tr><td class="nowrap"><b>ISO 27701</b></td><td><span class="st st-new">本期有動態</span></td><td>TAF 管理系統驗證機構認證方案服務手冊第 15 版草案徵詢至 12/28</td><td><a href="#u2">U2</a></td></tr>
+      <tr><td class="nowrap"><b>ISO 42001</b></td><td><span class="st st-new">本期有動態</span></td><td>TAF 發行 ISO/IEC 42006 認證規範 TAF-MS-AC01 第 1 版，公告 2027-01-01 起實施；認證方案服務手冊草案認證領域例示增列人工智慧管理系統；勞動部依 AI 風險分類框架發布雇主運用 AI 指引</td><td><a href="#u1">U1</a> <a href="#u2">U2</a> <a href="#u5">U5</a></td></tr>
+      <tr><td class="nowrap"><b>PIMS（個資法）</b></td><td><span class="st st-none">本期未收錄更新</span></td><td></td><td>—</td></tr>
+      <tr><td class="nowrap"><b>SSDLC</b></td><td><span class="st st-none">本期未收錄更新</span></td><td></td><td>—</td></tr>
+      <tr><td class="nowrap"><b>TISAX</b></td><td><span class="st st-none">本期未收錄更新</span></td><td></td><td>—</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ============ 四、未來重要日期 ============ -->
+<section class="part" id="deadlines">
+  <div class="part-h"><span class="no">四</span><h2>未來重要日期</h2><small>依日期排序，紅字為 60 天內</small></div>
+  <p class="note">這是跨期累積的清單，不只列本週新聞：收錄本期與先前各期查到、尚未到來的官方日期，每週重新核對官方頁面後保留或刪除。每列右側標示出處：「本期 U#」對應本期細節卡片；「先前追蹤」為先前各期收錄、日期還沒到的項目。</p>
+  <div class="tl">
+    <div class="is-soon"><span class="d">2026-12-21～2027-01-06</span><span class="w">TISAX</span><span>ENX 辦公室休假<a href="https://enx.com/news/ISA2027">官方</a><span class="org">先前追蹤</span></span></div>
+    <div class="is-soon"><span class="d">2026-12-23</span><span class="w">AML/CFT</span><span>AMLA 監理聯合會 RTS 草案（金融業、非金融業）徵詢截止（23:59 CET）<a href="https://www.amla.europa.eu/policy/public-consultations_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div class="is-soon"><span class="d">2026-12-28</span><span class="w">ISO 9001 等</span><span>TAF「管理系統驗證機構認證方案服務手冊」第 15 版草案徵詢截止<a href="https://www.taftw.org.tw/news/accredited/verification-agency/TSTafNews-000928/">官方</a><span class="org">本期 <a href="#u2">U2</a></span></span></div>
+    <div class="is-soon"><span class="d">2026 Q4</span><span class="w">CRA</span><span>執委會授權法規：EUCC 對 CRA 的推定符合<a href="https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation">官方</a><span class="org">先前追蹤</span></span></div>
+    <div class="is-soon"><span class="d">年底前</span><span class="w">ISMS</span><span>金管會 2026-12-07 新聞稿：金融機構完成 14 項資安自評，並提報最近一次董事會審議<a href="https://www.fsc.gov.tw/ch/home.jsp?id=96&amp;parentpath=0,2&amp;mcustomize=news_view.jsp&amp;dataserno=202612070004&amp;dtable=News">官方</a><span class="org">先前追蹤</span></span></div>
+    <div class="is-soon"><span class="d">2027-01-01</span><span class="w">ISO 42001</span><span>TAF-MS-AC01 第 1 版（ISO/IEC 42006:2025）實施<a href="https://www.taftw.org.tw/news/accredited/verification-agency/TSTafNews-000931/">官方</a><span class="org">本期 <a href="#u1">U1</a></span></span></div>
+    <div class="is-soon"><span class="d">2027-01-01</span><span class="w">TISAX</span><span>ISA2027 適用於 2027 年 1 月 1 日起訂購的 TISAX 評估<a href="https://enx.com/news/ISA2027">官方</a><span class="org">先前追蹤</span></span></div>
+    <div class="is-soon"><span class="d">2027-01-06</span><span class="w">AML/CFT</span><span>AMLA 區塊鏈分析 webinar 報名截止<a href="https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en">官方</a><span class="org">本期 <a href="#u4">U4</a></span></span></div>
+    <div class="is-soon"><span class="d">2027-01-12</span><span class="w">AML/CFT</span><span>AMLA 罰鍰基準金額指引草案公聽會（10:00–12:00 CET）<a href="https://www.amla.europa.eu/press-release-amla-consults-methodology-setting-amlcft-fines_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div class="is-soon"><span class="d">2027-01-13</span><span class="w">AML/CFT</span><span>AMLA 區塊鏈分析 webinar（14:00–15:00 CET）<a href="https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en">官方</a><span class="org">本期 <a href="#u4">U4</a></span></span></div>
+    <div class="is-soon"><span class="d">2027-02-05</span><span class="w">AML/CFT</span><span>AMLA 風險因子指引草案公聽會（09:30–12:30 CET）<a href="https://www.amla.europa.eu/events/public-hearing-draft-guidelines-risk-factors-2027-02-05_en">官方</a><span class="org">本期 <a href="#u9">U9</a></span></span></div>
+    <div class="is-soon"><span class="d">2027-02-10</span><span class="w">AML/CFT</span><span>AMLA 依賴第三方、委外與第三方安排指引草案公聽會<a href="https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2027-02-22～26</span><span class="w">AML/CFT</span><span>FATF 全會及工作小組會議<a href="https://www.fatf-gafi.org/en/calendars/events.html">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2027-02-25</span><span class="w">AML/CFT</span><span>AMLA 罰鍰基準金額指引草案徵詢截止（23:59 CET）<a href="https://www.amla.europa.eu/policy/public-consultations_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2027-02-26</span><span class="w">AML/CFT</span><span>AMLA 依賴第三方、委外與第三方安排指引草案徵詢截止（23:59 CET）<a href="https://www.amla.europa.eu/policy/public-consultations_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2027-03-19</span><span class="w">AML/CFT</span><span>AMLA 風險因子指引草案徵詢截止（23:59 CET）<a href="https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en">官方</a><span class="org">本期 <a href="#u9">U9</a></span></span></div>
+    <div><span class="d">明年第 1 季底</span><span class="w">ISMS</span><span>金管會 2026-12-07 新聞稿：預計將網路銀行及行動銀行非約定轉帳的簡訊 OTP 逐步退場<a href="https://www.fsc.gov.tw/ch/home.jsp?id=96&amp;parentpath=0,2&amp;mcustomize=news_view.jsp&amp;dataserno=202612070004&amp;dtable=News">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">明年 6 月底前</span><span class="w">ISO 42001</span><span>數發部 2026-12-15 新聞稿：目標完成 AI 首輪法規調適盤點<a href="https://moda.gov.tw/press/press-releases/21822">官方</a><span class="org">本期 <a href="#u5">U5</a></span></span></div>
+    <div><span class="d">2027-07-10</span><span class="w">AML/CFT</span><span>AMLR 適用，業者開始準備調整政策與程序；AMLA 與 EBA 於此前說明被取代的 EBA 指引<a href="https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2027-07-10</span><span class="w">AML/CFT</span><span>FIU 跨境分享可疑交易報告判斷標準 RTS 適用（執委會通過後）<a href="https://www.amla.europa.eu/document/download/30577561-f478-42ad-9509-25639291d0a0_en?filename=Final%20Report%20-%20draft%20RTS%20under%2031%283%29%20AMLD.pdf">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2027-10-30</span><span class="w">CRA</span><span>更多標準化成果<a href="https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2027-12-11</span><span class="w">CRA</span><span>CRA 全面適用<a href="https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2027-12-31</span><span class="w">ISO 13485</span><span>依 MDD／AIMDD 核發且仍有效證書的第 III 類及第 IIb 類植入式器材（縫線等除外）可上市或投入使用的期限<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0607">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2028-01-01</span><span class="w">AML/CFT</span><span>AMLA BWRA 指引與持續監控指引適用，取代 EBA 同主題指引<a href="https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2028-03-31</span><span class="w">ISO 9001</span><span>新發及初次驗證只能依 ISO 9001:2026<a href="https://global-aci.org/en/news/global-aci-publishes-transition-requirements-for-iso-90012026/">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2028-07-10</span><span class="w">AML/CFT</span><span>FIU 須導入並使用 FIU.net Match 功能的期限（RTS 第 5 條第 9 項）<a href="https://www.amla.europa.eu/document/download/30577561-f478-42ad-9509-25639291d0a0_en?filename=Final%20Report%20-%20draft%20RTS%20under%2031%283%29%20AMLD.pdf">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2028 年</span><span class="w">AML/CFT</span><span>AMLA 預計將中央聯絡點（CCP）最終 RTS 草案送交執委會<a href="https://www.amla.europa.eu/amla-publishes-report-central-contact-point-framework_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2028-12-31</span><span class="w">AML/CFT</span><span>義務機構依 AMLA 指引完成或更新全機構風險評估（BWRA）<a href="https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2029-07-10</span><span class="w">AML/CFT</span><span>BWRA 指引對 AMLR 第 3 條第 3 項 (n)、(o) 款義務機構適用<a href="https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en?filename=Final%20Report%20-%20Guidelines%20under%2010%284%29%20AMLR.pdf">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2029-07-10</span><span class="w">AML/CFT</span><span>風險因子指引草案對 AMLR 第 3 條第 3 項 (n)、(o) 款義務機構適用（草案 3.1）<a href="https://www.amla.europa.eu/document/download/5a2e28b8-70b7-4d39-adec-dd539f02d62e_en?filename=Consultation%20paper%20Guidelines%20on%20risk%20factors.pdf">官方</a><span class="org">本期 <a href="#u9">U9</a></span></span></div>
+    <div><span class="d">2029-09-30</span><span class="w">ISO 9001</span><span>已依 ISO 9001:2015 驗證的組織完成轉版期限<a href="https://global-aci.org/en/news/global-aci-publishes-transition-requirements-for-iso-90012026/">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2031-07-10</span><span class="w">AML/CFT</span><span>交易紀錄共同格式（ITS）適用（執委會通過後）<a href="https://www.amla.europa.eu/press-release-amla-finalises-standards-common-eu-format-reporting-suspicions_en">官方</a><span class="org">先前追蹤</span></span></div>
+    <div><span class="d">2032-07-10</span><span class="w">AML/CFT</span><span>可疑交易報告共同格式（ITS）適用（執委會通過後）<a href="https://www.amla.europa.eu/press-release-amla-finalises-standards-common-eu-format-reporting-suspicions_en">官方</a><span class="org">先前追蹤</span></span></div>
+  </div>
+</section>
+
+
+</div>
+</main>
+
+<footer class="foot gut"><div class="in"><nav class="issue-nav" aria-label="其他期數"><a class="issue-prev" href="../vol4/">&larr; 上一期 Vol.4</a></nav><span>思維風險管理顧問 RISKMANCER｜法規更新周報 Vol.5</span><span>AI 產出，內部參考用；對外引用前請核對原文出處</span></div></footer>
+
+<script type="application/json" id="issue-stats">{"issue":5,"date":"2026-12-19","period_start":"2026-12-12","updates":9,"law_count":1,"open_consultations":2,"items_with_updates":7,"types":{"law":1,"draft":2,"guide":0,"faq":0,"press":6}}</script>
+<script>
+(function(){
+  var rows=[].slice.call(document.querySelectorAll('.list tbody tr'));
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  var empty=document.getElementById('empty');
+  var btns=[].slice.call(document.querySelectorAll('.filters button'));
+  function apply(t){
+    var n=0;
+    rows.forEach(function(r){r.hidden=!(t==='all'||r.dataset.t===t)});
+    cards.forEach(function(c){var ok=t==='all'||c.dataset.t===t;c.hidden=!ok;if(ok)n++});
+    empty.hidden=n>0;
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.t)})});
+  [].slice.call(document.querySelectorAll('a.stat[data-go]')).forEach(function(a){a.addEventListener('click',function(){apply(a.dataset.go)})});
+})();
+</script>
+<script>
+(function(){
+  /* 對照表加欄名（手機堆疊時顯示） */
+  [].slice.call(document.querySelectorAll('table.diff')).forEach(function(t){
+    var h=[].slice.call(t.querySelectorAll('thead th')).map(function(x){return x.textContent.trim()});
+    [].slice.call(t.querySelectorAll('tbody tr')).forEach(function(r){
+      [].slice.call(r.children).forEach(function(td,i){if(h[i])td.setAttribute('data-label',h[i])});
+    });
+  });
+  /* 手機：細節卡片預設收合 */
+  if(!window.matchMedia('(max-width:640px)').matches)return;
+  [].slice.call(document.querySelectorAll('.card')).forEach(function(c){
+    var b=c.querySelector('.card-b');if(!b)return;
+    var btn=document.createElement('button');btn.type='button';btn.className='fold-btn';
+    function set(f){c.classList.toggle('folded',f);btn.textContent=f?'展開細節 ↓':'收起 ↑';btn.setAttribute('aria-expanded',String(!f))}
+    btn.addEventListener('click',function(){set(!c.classList.contains('folded'))});
+    b.appendChild(btn);set(true);c._set=set;
+  });
+  function openHash(){var c=document.getElementById(location.hash.slice(1));if(c&&c._set)c._set(false)}
+  window.addEventListener('hashchange',openHash);openHash();
+})();
+</script>
+<!-- ===== 周報快速留言（插在頁尾 script 之後）===== -->
+<style>
+.cm{border-top:1px dashed var(--line);padding-top:14px;display:grid;gap:8px}
+.cm-h{font-size:.85rem;color:var(--muted);display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+.cm-h b{color:var(--ink);font-weight:700}
+.cm-q{font-size:.85rem;color:var(--muted);border-left:3px solid var(--goose);padding:6px 10px;background:var(--surface);display:flex;gap:8px;align-items:flex-start}
+.cm-q[hidden]{display:none}
+.cm-q span{flex:1;min-width:0;overflow-wrap:anywhere}
+.cm-q button{border:0;background:none;color:var(--muted);cursor:pointer;font:inherit;padding:0 4px}
+.cm textarea{font:inherit;font-size:.92rem;line-height:1.6;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:2px;padding:9px 12px;min-height:44px;resize:vertical;width:100%;box-sizing:border-box}
+.cm textarea:focus{outline:2px solid var(--goose);outline-offset:-1px}
+.cm-row{display:none;gap:8px;align-items:center;flex-wrap:wrap}
+.cm.on .cm-row{display:flex}
+.cm-row input{font:inherit;font-size:.85rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:2px;padding:7px 10px;width:10em}
+.cm-row small{color:var(--muted);font-size:.75rem}
+.cm-row .sp{flex:1}
+.cm-send{font:inherit;font-weight:700;color:#0a4c47;background:var(--goose);border:1px solid #e0af00;border-radius:2px;padding:7px 18px;cursor:pointer}
+.cm-send:hover{background:#ffd43b}
+.cm-send:disabled{opacity:.55;cursor:default}
+.cm-ok{font-size:.85rem;color:var(--jade-ui)}
+.cm-all{margin:24px 0 0;padding:16px 20px;border:1px solid var(--line);border-left:4px solid var(--goose);background:var(--surface)}
+.cm-all .cm{border-top:0;padding-top:0}
+.cm-end{margin:32px auto 24px;background:#fff6cc;border:1px solid #f0d46b;border-left:6px solid var(--goose)}
+.cm-end .cm-h,.cm-end .cm-h b{color:#4a3b00}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .cm-end{background:#2e2710;border-color:#5c4a12}:root:not([data-theme="light"]) .cm-end .cm-h,:root:not([data-theme="light"]) .cm-end .cm-h b{color:#f5e3a1}}
+:root[data-theme="dark"] .cm-end{background:#2e2710;border-color:#5c4a12}
+:root[data-theme="dark"] .cm-end .cm-h,:root[data-theme="dark"] .cm-end .cm-h b{color:#f5e3a1}
+.cm-chip{position:absolute;z-index:60;display:none;font:inherit;font-size:.85rem;font-weight:700;color:#0a4c47;background:var(--goose);border:1px solid #e0af00;border-radius:2px;padding:6px 12px;box-shadow:0 2px 10px rgba(0,0,0,.2);cursor:pointer}
+@media (max-width:640px){
+  .cm-h span:last-child{display:none}
+  .cm textarea{min-height:76px;overflow:hidden}
+  .cm-row input{flex:1;width:auto}
+  .cm-row small{display:none}
+  .cm-send{flex:1;padding:9px}
+  .cm-all{padding:12px 14px}
+}
+</style>
+<script>
+(function(){
+  var EP='https://script.google.com/macros/s/AKfycbyjx8hRsVUa7Q9INSc-l8xLghAzqcLItBcDmjzol0SKwoUt2x6UucIAuJqIrw5Vq-f_/exec';   // Apps Script 網頁應用程式網址；留空 = 預覽模式（不實際送出）
+  var VOL='Vol.5';
+  var live=EP.indexOf('__')!==0 && EP!=='';
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k)||'';localStorage.setItem(k,v)}catch(e){return ''}}
+
+  function makeBox(item, hint){
+    var w=document.createElement('div'); w.className='cm'; w.dataset.item=item;
+    w.innerHTML='<div class="cm-h"><span><b>留言</b>　'+hint+'</span><span>也可以反白頁面文字，按「留言」引用</span></div>'+
+      '<div class="cm-q" hidden><span></span><button type="button" aria-label="移除引用">✕</button></div>'+
+      '<textarea rows="1" aria-label="留言內容" placeholder="有任何想法都歡迎留言，例如：這個日期好像和原文不太一樣？"></textarea>'+
+      '<div class="cm-row"><input type="text" maxlength="20" aria-label="你的名字" placeholder="你的名字"><small>Ctrl+Enter 送出</small><span class="sp"></span><button type="button" class="cm-send">送出</button></div>'+
+      '<div class="cm-ok" role="status" hidden></div>';
+    var ta=w.querySelector('textarea'), nm=w.querySelector('input'), btn=w.querySelector('.cm-send'),
+        q=w.querySelector('.cm-q'), ok=w.querySelector('.cm-ok');
+    nm.value=store('rw_name');
+    ta.addEventListener('focus',function(){w.classList.add('on');ok.hidden=true});
+    ta.addEventListener('input',function(){ta.style.height='auto';ta.style.height=Math.min(ta.scrollHeight+2,320)+'px'});
+    ta.addEventListener('keydown',function(e){if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();send()}});
+    q.querySelector('button').addEventListener('click',function(){q.hidden=true;q.querySelector('span').textContent=''});
+    btn.addEventListener('click',send);
+    function send(){
+      var text=ta.value.trim(); if(!text){ta.focus();return}
+      var quote=q.hidden?'':q.querySelector('span').textContent;
+      var name=nm.value.trim(); store('rw_name',name);
+      var p={vol:VOL,item:item,quote:quote,comment:text,name:name,page:location.href};
+      btn.disabled=true; btn.textContent='送出中…';
+      var done=function(msg){
+        btn.disabled=false; btn.textContent='送出';
+        ta.value=''; ta.style.height=''; q.hidden=true; q.querySelector('span').textContent='';
+        ok.textContent=msg; ok.hidden=false;
+      };
+      if(!live){setTimeout(function(){done('預覽模式：沒有實際送出。正式版會直接送到 Zoe 的回饋表。')},300);return}
+      fetch(EP,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)})
+        .then(function(){done('已收到，謝謝您的指教！')})
+        .catch(function(){btn.disabled=false;btn.textContent='送出';ok.textContent='好像沒有送出成功，麻煩稍後再試一次（內容還保留在框裡）。';ok.hidden=false});
+    }
+    w.setQuote=function(t){q.querySelector('span').textContent='「'+t+'」';q.hidden=false};
+    w.focusBox=function(){w.classList.add('on');ta.focus({preventScroll:true});w.scrollIntoView({block:'center',behavior:'smooth'})};
+    return w;
+  }
+
+  // 1) 每則更新卡片底部
+  document.querySelectorAll('article.card[id^="u"]').forEach(function(card){
+    var body=card.querySelector('.card-b'); if(!body) return;
+    var id=card.id.toUpperCase();
+    body.insertBefore(makeBox(id,'對 '+id+' 有任何想法，都歡迎指教'), body.querySelector(':scope>.fold-btn'));
+  });
+  // 2) 單則細節區塊後面
+  var cards=document.querySelector('#detail .cards');
+  if(cards){var a=document.createElement('div');a.className='cm-all';a.appendChild(makeBox('整體','對周報整體有任何建議（想追蹤的法規、版面、頻率…），都很歡迎告訴我'));cards.parentNode.insertBefore(a,cards.nextSibling)}
+  // 3) 頁面最末端
+  var foot=document.querySelector('footer.foot'), endBox=null;
+  if(foot){var g=document.createElement('div');g.className='gut';var i=document.createElement('div');i.className='in cm-all cm-end';endBox=makeBox('整體','謝謝您看完這期！如果有需要更正、想補充的地方，或對周報有任何建議，都很歡迎留言指教');i.appendChild(endBox);g.appendChild(i);foot.parentNode.insertBefore(g,foot)}
+
+  // 反白文字 → 浮出「留言」按鈕
+  var chip=document.createElement('button'); chip.type='button'; chip.className='cm-chip'; chip.textContent='💬 留言';
+  document.body.appendChild(chip);
+  var pending=null;
+  function hideChip(){chip.style.display='none';pending=null}
+  function check(){
+    var s=window.getSelection(); if(!s||s.isCollapsed||!s.rangeCount){hideChip();return}
+    var t=s.toString().replace(/\s+/g,' ').trim(); if(t.length<2){hideChip();return}
+    var node=s.anchorNode; var el=node&&(node.nodeType===1?node:node.parentElement);
+    if(!el||el.closest('.cm')||el.closest('.cm-chip')){hideChip();return}
+    var card=el.closest('article.card[id^="u"]');
+    var box=card?card.querySelector('.cm'):endBox; if(!box){hideChip();return}
+    var r=s.getRangeAt(0).getBoundingClientRect();
+    pending={box:box,card:card,text:t.length>300?t.slice(0,300)+'…':t};
+    chip.style.display='block';
+    var left=Math.min(Math.max(8,r.left+window.scrollX),document.documentElement.clientWidth-chip.offsetWidth-8+window.scrollX);
+    chip.style.left=left+'px'; chip.style.top=(r.bottom+window.scrollY+8)+'px';
+  }
+  var tmr; document.addEventListener('selectionchange',function(){clearTimeout(tmr);tmr=setTimeout(check,250)});
+  chip.addEventListener('mousedown',function(e){e.preventDefault()});
+  chip.addEventListener('click',function(){
+    if(!pending) return; var p=pending;
+    if(p.card&&p.card.classList.contains('folded')){var fb=p.card.querySelector('.fold-btn');if(fb)fb.click()}
+    p.box.setQuote(p.text); window.getSelection().removeAllRanges(); hideChip(); p.box.focusBox();
+  });
+})();
+</script>
